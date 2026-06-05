@@ -1,0 +1,2280 @@
+{
+  "pack": "shadowdark.gear",
+  "label": "Gear",
+  "folderId": "LVzvIhYHieRT4O6q",
+  "count": 31,
+  "documents": [
+    {
+      "_id": "1T8oUkfkBtYTLNF3",
+      "effects": [],
+      "folder": "LVzvIhYHieRT4O6q",
+      "img": "icons/weapons/swords/sword-hilt-steel-green.webp",
+      "name": "Bastard Sword",
+      "system": {
+        "description": "",
+        "source": {
+          "title": "core-rules"
+        },
+        "broken": false,
+        "canBeEquipped": true,
+        "cost": {
+          "cp": 0,
+          "gp": 10,
+          "sp": 0
+        },
+        "equipped": false,
+        "isAmmunition": false,
+        "isPhysical": true,
+        "magicItem": false,
+        "quantity": 1,
+        "slots": {
+          "free_carry": 0,
+          "per_slot": 1,
+          "slots_used": 2
+        },
+        "stashed": false,
+        "ammoClass": "",
+        "baseWeapon": "",
+        "bonuses": {
+          "attackBonus": 0,
+          "critical": {
+            "failureThreshold": 1,
+            "multiplier": 2,
+            "successThreshold": 20
+          },
+          "damageBonus": 0,
+          "damageMultiplier": 1
+        },
+        "damage": {
+          "numDice": 1,
+          "oneHanded": "d8",
+          "twoHanded": "d10",
+          "bonus": 0
+        },
+        "properties": [
+          "Compendium.shadowdark.properties.Item.qEIYaQ9j2EUmSrx6"
+        ],
+        "range": "close",
+        "type": "melee",
+        "weaponMastery": false,
+        "attackBonus": 0,
+        "predefinedEffects": ""
+      },
+      "type": "Weapon",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "3DxwBvjceq0FxcsC",
+      "effects": [],
+      "folder": "LVzvIhYHieRT4O6q",
+      "img": "icons/weapons/axes/axe-broad-purple.webp",
+      "name": "Handaxe",
+      "system": {
+        "description": "<p><strong>Finesse (F).</strong> You can use your Strength or Dexterity when attacking with this weapon.</p><p><strong>Thrown (Th).</strong> You can throw this weapon to make a ranged attack with it using Strength.</p>",
+        "source": {
+          "title": "cursed-scroll-3",
+          "page": 0
+        },
+        "broken": false,
+        "canBeEquipped": true,
+        "cost": {
+          "cp": 0,
+          "gp": 2,
+          "sp": 0
+        },
+        "equipped": false,
+        "isAmmunition": false,
+        "isPhysical": true,
+        "magicItem": false,
+        "quantity": 1,
+        "slots": {
+          "free_carry": 0,
+          "per_slot": 1,
+          "slots_used": 1
+        },
+        "stashed": false,
+        "ammoClass": "",
+        "baseWeapon": "",
+        "bonuses": {
+          "attackBonus": 0,
+          "critical": {
+            "failureThreshold": 1,
+            "multiplier": 2,
+            "successThreshold": 20
+          },
+          "damageBonus": 0,
+          "damageMultiplier": 1
+        },
+        "damage": {
+          "numDice": 1,
+          "oneHanded": "d6",
+          "twoHanded": ""
+        },
+        "properties": [
+          "Compendium.shadowdark.properties.Item.rqQwpoeWEqi0ZcYK",
+          "Compendium.shadowdark.properties.Item.c35ROL1nXwC840kC"
+        ],
+        "range": "near",
+        "type": "melee",
+        "weaponMastery": false,
+        "predefinedEffects": ""
+      },
+      "type": "Weapon",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "4nmzFv43ua8nZDS7",
+      "effects": [],
+      "folder": "LVzvIhYHieRT4O6q",
+      "img": "icons/weapons/polearms/pike-flared-brown.webp",
+      "name": "Pike",
+      "system": {
+        "description": "<p><strong>Range.</strong> 2x Close</p><p>Requires 2 slots.</p>",
+        "source": {
+          "title": "cursed-scroll-2",
+          "page": 0
+        },
+        "broken": false,
+        "canBeEquipped": true,
+        "cost": {
+          "cp": 0,
+          "gp": 10,
+          "sp": 0
+        },
+        "equipped": false,
+        "isAmmunition": false,
+        "isPhysical": true,
+        "magicItem": false,
+        "quantity": 1,
+        "slots": {
+          "free_carry": 0,
+          "per_slot": 1,
+          "slots_used": 2
+        },
+        "stashed": false,
+        "ammoClass": "",
+        "baseWeapon": "",
+        "bonuses": {
+          "attackBonus": 0,
+          "critical": {
+            "failureThreshold": 1,
+            "multiplier": 2,
+            "successThreshold": 20
+          },
+          "damageBonus": 0,
+          "damageMultiplier": 1
+        },
+        "damage": {
+          "numDice": 1,
+          "oneHanded": "",
+          "twoHanded": "d10"
+        },
+        "properties": [
+          "Compendium.shadowdark.properties.Item.b6Gm2ULKj2qyy2xJ"
+        ],
+        "range": "close",
+        "type": "melee",
+        "weaponMastery": false,
+        "predefinedEffects": ""
+      },
+      "type": "Weapon",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "9Pnhl6SOsbf6qDmt",
+      "effects": [],
+      "folder": "LVzvIhYHieRT4O6q",
+      "img": "icons/weapons/axes/axe-broad-engraved-chipped-blue.webp",
+      "name": "Greataxe",
+      "system": {
+        "description": "",
+        "source": {
+          "title": "core-rules"
+        },
+        "broken": false,
+        "canBeEquipped": true,
+        "cost": {
+          "cp": 0,
+          "gp": 10,
+          "sp": 0
+        },
+        "equipped": false,
+        "isAmmunition": false,
+        "isPhysical": true,
+        "magicItem": false,
+        "quantity": 1,
+        "slots": {
+          "free_carry": 0,
+          "per_slot": 1,
+          "slots_used": 2
+        },
+        "stashed": false,
+        "ammoClass": "",
+        "baseWeapon": "",
+        "bonuses": {
+          "attackBonus": 0,
+          "critical": {
+            "failureThreshold": 1,
+            "multiplier": 2,
+            "successThreshold": 20
+          },
+          "damageBonus": 0,
+          "damageMultiplier": 1
+        },
+        "damage": {
+          "numDice": 1,
+          "oneHanded": "d8",
+          "twoHanded": "d10",
+          "bonus": 0
+        },
+        "properties": [
+          "Compendium.shadowdark.properties.Item.qEIYaQ9j2EUmSrx6"
+        ],
+        "range": "close",
+        "type": "melee",
+        "weaponMastery": false,
+        "attackBonus": 0,
+        "predefinedEffects": ""
+      },
+      "type": "Weapon",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "9eTpsuEuzL3Vaxge",
+      "effects": [],
+      "folder": "LVzvIhYHieRT4O6q",
+      "img": "icons/weapons/staves/staff-ornate-purple.webp",
+      "name": "Staff",
+      "system": {
+        "description": "",
+        "source": {
+          "title": "core-rules"
+        },
+        "broken": false,
+        "canBeEquipped": true,
+        "cost": {
+          "cp": 0,
+          "gp": 0,
+          "sp": 5
+        },
+        "equipped": false,
+        "isAmmunition": false,
+        "isPhysical": true,
+        "magicItem": false,
+        "quantity": 1,
+        "slots": {
+          "free_carry": 0,
+          "per_slot": 1,
+          "slots_used": 1
+        },
+        "stashed": false,
+        "ammoClass": "",
+        "baseWeapon": "",
+        "bonuses": {
+          "attackBonus": 0,
+          "critical": {
+            "failureThreshold": 1,
+            "multiplier": 2,
+            "successThreshold": 20
+          },
+          "damageBonus": 0,
+          "damageMultiplier": 1
+        },
+        "damage": {
+          "numDice": 1,
+          "oneHanded": "",
+          "twoHanded": "d4",
+          "bonus": 0
+        },
+        "properties": [
+          "Compendium.shadowdark.properties.Item.b6Gm2ULKj2qyy2xJ"
+        ],
+        "range": "close",
+        "type": "melee",
+        "weaponMastery": false,
+        "attackBonus": 0,
+        "predefinedEffects": ""
+      },
+      "type": "Weapon",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "B3ZPeUtbChN8lrDm",
+      "effects": [],
+      "folder": "LVzvIhYHieRT4O6q",
+      "img": "icons/weapons/polearms/javelin.webp",
+      "name": "Javelin",
+      "system": {
+        "description": "",
+        "source": {
+          "title": "core-rules"
+        },
+        "broken": false,
+        "canBeEquipped": true,
+        "cost": {
+          "cp": 0,
+          "gp": 0,
+          "sp": 5
+        },
+        "equipped": false,
+        "isAmmunition": false,
+        "isPhysical": true,
+        "magicItem": false,
+        "quantity": 1,
+        "slots": {
+          "free_carry": 0,
+          "per_slot": 1,
+          "slots_used": 1
+        },
+        "stashed": false,
+        "ammoClass": "",
+        "baseWeapon": "",
+        "bonuses": {
+          "attackBonus": 0,
+          "critical": {
+            "failureThreshold": 1,
+            "multiplier": 2,
+            "successThreshold": 20
+          },
+          "damageBonus": 0,
+          "damageMultiplier": 1
+        },
+        "damage": {
+          "numDice": 1,
+          "oneHanded": "d4",
+          "twoHanded": "",
+          "bonus": 0
+        },
+        "properties": [
+          "Compendium.shadowdark.properties.Item.c35ROL1nXwC840kC"
+        ],
+        "range": "far",
+        "type": "melee",
+        "weaponMastery": false,
+        "attackBonus": 0,
+        "predefinedEffects": ""
+      },
+      "type": "Weapon",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "BThyJ1NC6JcRXxeX",
+      "effects": [],
+      "folder": "LVzvIhYHieRT4O6q",
+      "img": "icons/weapons/clubs/club-barbed-skull.webp",
+      "name": "Morningstar",
+      "system": {
+        "description": "",
+        "source": {
+          "title": "cursed-scroll-2",
+          "page": 0
+        },
+        "broken": false,
+        "canBeEquipped": true,
+        "cost": {
+          "cp": 0,
+          "gp": 5,
+          "sp": 0
+        },
+        "equipped": false,
+        "isAmmunition": false,
+        "isPhysical": true,
+        "magicItem": false,
+        "quantity": 1,
+        "slots": {
+          "free_carry": 0,
+          "per_slot": 1,
+          "slots_used": 1
+        },
+        "stashed": false,
+        "ammoClass": "",
+        "baseWeapon": "",
+        "bonuses": {
+          "attackBonus": 0,
+          "critical": {
+            "failureThreshold": 1,
+            "multiplier": 2,
+            "successThreshold": 20
+          },
+          "damageBonus": 0,
+          "damageMultiplier": 1
+        },
+        "damage": {
+          "numDice": 1,
+          "oneHanded": "d6",
+          "twoHanded": "d8"
+        },
+        "properties": [
+          "Compendium.shadowdark.properties.Item.qEIYaQ9j2EUmSrx6"
+        ],
+        "range": "close",
+        "type": "melee",
+        "weaponMastery": false,
+        "predefinedEffects": ""
+      },
+      "type": "Weapon",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "C3mc5OlKPSJNMrng",
+      "effects": [],
+      "folder": "LVzvIhYHieRT4O6q",
+      "img": "icons/weapons/daggers/dagger-jeweled-purple.webp",
+      "name": "Dagger",
+      "system": {
+        "description": "",
+        "source": {
+          "title": "core-rules"
+        },
+        "broken": false,
+        "canBeEquipped": true,
+        "cost": {
+          "cp": 0,
+          "gp": 1,
+          "sp": 0
+        },
+        "equipped": false,
+        "isAmmunition": false,
+        "isPhysical": true,
+        "magicItem": false,
+        "quantity": 1,
+        "slots": {
+          "free_carry": 0,
+          "per_slot": 1,
+          "slots_used": 1
+        },
+        "stashed": false,
+        "ammoClass": "",
+        "baseWeapon": "",
+        "bonuses": {
+          "attackBonus": 0,
+          "critical": {
+            "failureThreshold": 1,
+            "multiplier": 2,
+            "successThreshold": 20
+          },
+          "damageBonus": 0,
+          "damageMultiplier": 1
+        },
+        "damage": {
+          "numDice": 1,
+          "oneHanded": "d4",
+          "twoHanded": "",
+          "bonus": 0
+        },
+        "properties": [
+          "Compendium.shadowdark.properties.Item.rqQwpoeWEqi0ZcYK",
+          "Compendium.shadowdark.properties.Item.c35ROL1nXwC840kC"
+        ],
+        "range": "near",
+        "type": "melee",
+        "weaponMastery": false,
+        "attackBonus": 0,
+        "predefinedEffects": ""
+      },
+      "type": "Weapon",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "DKBDkJ3LcRv8scLv",
+      "effects": [],
+      "folder": "LVzvIhYHieRT4O6q",
+      "img": "icons/weapons/swords/scimitar-guard-gold.webp",
+      "name": "Scimitar",
+      "system": {
+        "description": "",
+        "source": {
+          "title": "cursed-scroll-2",
+          "page": 0
+        },
+        "broken": false,
+        "canBeEquipped": true,
+        "cost": {
+          "cp": 0,
+          "gp": 8,
+          "sp": 0
+        },
+        "equipped": false,
+        "isAmmunition": false,
+        "isPhysical": true,
+        "magicItem": false,
+        "quantity": 1,
+        "slots": {
+          "free_carry": 0,
+          "per_slot": 1,
+          "slots_used": 1
+        },
+        "stashed": false,
+        "ammoClass": "",
+        "baseWeapon": "",
+        "bonuses": {
+          "attackBonus": 0,
+          "critical": {
+            "failureThreshold": 1,
+            "multiplier": 2,
+            "successThreshold": 20
+          },
+          "damageBonus": 0,
+          "damageMultiplier": 1
+        },
+        "damage": {
+          "numDice": 1,
+          "oneHanded": "d6",
+          "twoHanded": ""
+        },
+        "properties": [
+          "Compendium.shadowdark.properties.Item.rqQwpoeWEqi0ZcYK"
+        ],
+        "range": "close",
+        "type": "melee",
+        "weaponMastery": false,
+        "predefinedEffects": ""
+      },
+      "type": "Weapon",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "FWgFPQDKkBiTMYhd",
+      "effects": [],
+      "folder": "LVzvIhYHieRT4O6q",
+      "img": "icons/weapons/slings/slingshot-wood.webp",
+      "name": "Sling",
+      "system": {
+        "description": "",
+        "source": {
+          "title": "cursed-scroll-2",
+          "page": 0
+        },
+        "broken": false,
+        "canBeEquipped": true,
+        "cost": {
+          "cp": 0,
+          "gp": 5,
+          "sp": 0
+        },
+        "equipped": false,
+        "isAmmunition": false,
+        "isPhysical": true,
+        "magicItem": false,
+        "quantity": 1,
+        "slots": {
+          "free_carry": 0,
+          "per_slot": 1,
+          "slots_used": 1
+        },
+        "stashed": false,
+        "ammoClass": "",
+        "baseWeapon": "",
+        "bonuses": {
+          "attackBonus": 0,
+          "critical": {
+            "failureThreshold": 1,
+            "multiplier": 2,
+            "successThreshold": 20
+          },
+          "damageBonus": 0,
+          "damageMultiplier": 1
+        },
+        "damage": {
+          "numDice": 1,
+          "oneHanded": "d4",
+          "twoHanded": ""
+        },
+        "properties": [],
+        "range": "far",
+        "type": "ranged",
+        "weaponMastery": false,
+        "predefinedEffects": ""
+      },
+      "type": "Weapon",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "FkcwP4cmpdM5pcOm",
+      "effects": [],
+      "folder": "LVzvIhYHieRT4O6q",
+      "img": "icons/weapons/thrown/dart-feathered.webp",
+      "name": "Blowgun",
+      "system": {
+        "description": "",
+        "source": {
+          "title": "cursed-scroll-2",
+          "page": 0
+        },
+        "broken": false,
+        "canBeEquipped": true,
+        "cost": {
+          "cp": 0,
+          "gp": 5,
+          "sp": 0
+        },
+        "equipped": false,
+        "isAmmunition": false,
+        "isPhysical": true,
+        "magicItem": false,
+        "quantity": 1,
+        "slots": {
+          "free_carry": 0,
+          "per_slot": 1,
+          "slots_used": 1
+        },
+        "stashed": false,
+        "ammoClass": "",
+        "baseWeapon": "",
+        "bonuses": {
+          "attackBonus": 0,
+          "critical": {
+            "failureThreshold": 1,
+            "multiplier": 2,
+            "successThreshold": 20
+          },
+          "damageBonus": 0,
+          "damageMultiplier": 1
+        },
+        "damage": {
+          "numDice": 1,
+          "oneHanded": "",
+          "twoHanded": ""
+        },
+        "properties": [
+          "Compendium.shadowdark.properties.Item.vobaPJfoZ1e50eab"
+        ],
+        "range": "near",
+        "type": "ranged",
+        "weaponMastery": false,
+        "predefinedEffects": ""
+      },
+      "type": "Weapon",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "GgSheZNm2cOQYpZP",
+      "effects": [],
+      "folder": "LVzvIhYHieRT4O6q",
+      "img": "icons/weapons/misc/whip-red-yellow.webp",
+      "name": "Whip",
+      "system": {
+        "description": "<p><strong>Type:</strong> Melee or Ranged.</p><p><strong>Range:</strong> Close or Near</p><p><strong>Finesse (F).</strong> You may use your STR or DEX when attacking with this weapon.</p><p><strong>Lash (La).</strong> When you make a ranged attack with this weapon, it does not leave your grasp.</p>",
+        "source": {
+          "title": "cursed-scroll-2",
+          "page": 0
+        },
+        "broken": false,
+        "canBeEquipped": true,
+        "cost": {
+          "cp": 0,
+          "gp": 10,
+          "sp": 0
+        },
+        "equipped": false,
+        "isAmmunition": false,
+        "isPhysical": true,
+        "magicItem": false,
+        "quantity": 1,
+        "slots": {
+          "free_carry": 0,
+          "per_slot": 1,
+          "slots_used": 1
+        },
+        "stashed": false,
+        "ammoClass": "",
+        "baseWeapon": "",
+        "bonuses": {
+          "attackBonus": 0,
+          "critical": {
+            "failureThreshold": 1,
+            "multiplier": 2,
+            "successThreshold": 20
+          },
+          "damageBonus": 0,
+          "damageMultiplier": 1
+        },
+        "damage": {
+          "numDice": 1,
+          "oneHanded": "d4",
+          "twoHanded": ""
+        },
+        "properties": [
+          "Compendium.shadowdark.properties.Item.K5d1agm6gzaTLr1k",
+          "Compendium.shadowdark.properties.Item.rqQwpoeWEqi0ZcYK"
+        ],
+        "range": "near",
+        "type": "ranged",
+        "weaponMastery": false,
+        "predefinedEffects": ""
+      },
+      "type": "Weapon",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "GzA5T0aewhouRsa3",
+      "effects": [],
+      "folder": "LVzvIhYHieRT4O6q",
+      "img": "icons/weapons/bows/longbow-leather-green.webp",
+      "name": "Longbow",
+      "system": {
+        "description": "",
+        "source": {
+          "title": "core-rules"
+        },
+        "broken": false,
+        "canBeEquipped": true,
+        "cost": {
+          "cp": 0,
+          "gp": 8,
+          "sp": 0
+        },
+        "equipped": false,
+        "isAmmunition": false,
+        "isPhysical": true,
+        "magicItem": false,
+        "quantity": 1,
+        "slots": {
+          "free_carry": 0,
+          "per_slot": 1,
+          "slots_used": 1
+        },
+        "stashed": false,
+        "ammoClass": "arrows",
+        "baseWeapon": "",
+        "bonuses": {
+          "attackBonus": 0,
+          "critical": {
+            "failureThreshold": 1,
+            "multiplier": 2,
+            "successThreshold": 20
+          },
+          "damageBonus": 0,
+          "damageMultiplier": 1
+        },
+        "damage": {
+          "numDice": 1,
+          "oneHanded": "",
+          "twoHanded": "d8",
+          "bonus": 0
+        },
+        "properties": [
+          "Compendium.shadowdark.properties.Item.b6Gm2ULKj2qyy2xJ"
+        ],
+        "range": "far",
+        "type": "ranged",
+        "weaponMastery": false,
+        "attackBonus": 0,
+        "predefinedEffects": ""
+      },
+      "type": "Weapon",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "JM2XN855QYNhgtre",
+      "effects": [],
+      "folder": "LVzvIhYHieRT4O6q",
+      "img": "icons/weapons/clubs/club-banded-steel.webp",
+      "name": "Club",
+      "system": {
+        "description": "",
+        "source": {
+          "title": "core-rules"
+        },
+        "broken": false,
+        "canBeEquipped": true,
+        "cost": {
+          "cp": 5,
+          "gp": 0,
+          "sp": 0
+        },
+        "equipped": false,
+        "isAmmunition": false,
+        "isPhysical": true,
+        "magicItem": false,
+        "quantity": 1,
+        "slots": {
+          "free_carry": 0,
+          "per_slot": 1,
+          "slots_used": 1
+        },
+        "stashed": false,
+        "ammoClass": "",
+        "baseWeapon": "",
+        "bonuses": {
+          "attackBonus": 0,
+          "critical": {
+            "failureThreshold": 1,
+            "multiplier": 2,
+            "successThreshold": 20
+          },
+          "damageBonus": 0,
+          "damageMultiplier": 1
+        },
+        "damage": {
+          "numDice": 1,
+          "oneHanded": "d4",
+          "twoHanded": "",
+          "bonus": 0
+        },
+        "properties": [],
+        "range": "close",
+        "type": "melee",
+        "weaponMastery": false,
+        "attackBonus": 0,
+        "predefinedEffects": ""
+      },
+      "type": "Weapon",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "KQTWQwznjK80gVEU",
+      "effects": [],
+      "folder": "LVzvIhYHieRT4O6q",
+      "img": "icons/weapons/swords/shortsword-guard-worn.webp",
+      "name": "Shortsword",
+      "system": {
+        "description": "",
+        "source": {
+          "title": "core-rules"
+        },
+        "broken": false,
+        "canBeEquipped": true,
+        "cost": {
+          "cp": 0,
+          "gp": 7,
+          "sp": 0
+        },
+        "equipped": false,
+        "isAmmunition": false,
+        "isPhysical": true,
+        "magicItem": false,
+        "quantity": 1,
+        "slots": {
+          "free_carry": 0,
+          "per_slot": 1,
+          "slots_used": 1
+        },
+        "stashed": false,
+        "ammoClass": "",
+        "baseWeapon": "",
+        "bonuses": {
+          "attackBonus": 0,
+          "critical": {
+            "failureThreshold": 1,
+            "multiplier": 2,
+            "successThreshold": 20
+          },
+          "damageBonus": 0,
+          "damageMultiplier": 1
+        },
+        "damage": {
+          "numDice": 1,
+          "oneHanded": "d6",
+          "twoHanded": "",
+          "bonus": 0
+        },
+        "properties": [],
+        "range": "close",
+        "type": "melee",
+        "weaponMastery": false,
+        "attackBonus": 0,
+        "predefinedEffects": ""
+      },
+      "type": "Weapon",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "LW3MgxeOaEPPaiY2",
+      "effects": [],
+      "folder": "LVzvIhYHieRT4O6q",
+      "img": "icons/tools/fasteners/chain-hook-grey.webp",
+      "name": "Razor Chain",
+      "system": {
+        "description": "",
+        "source": {
+          "title": "cursed-scroll-2",
+          "page": 0
+        },
+        "broken": false,
+        "canBeEquipped": true,
+        "cost": {
+          "cp": 0,
+          "gp": 12,
+          "sp": 0
+        },
+        "equipped": false,
+        "isAmmunition": false,
+        "isPhysical": true,
+        "magicItem": false,
+        "quantity": 1,
+        "slots": {
+          "free_carry": 0,
+          "per_slot": 1,
+          "slots_used": 1
+        },
+        "stashed": false,
+        "ammoClass": "",
+        "baseWeapon": "",
+        "bonuses": {
+          "attackBonus": 0,
+          "critical": {
+            "failureThreshold": 1,
+            "multiplier": 2,
+            "successThreshold": 20
+          },
+          "damageBonus": 0,
+          "damageMultiplier": 1
+        },
+        "damage": {
+          "numDice": 1,
+          "oneHanded": "d6",
+          "twoHanded": ""
+        },
+        "properties": [
+          "Compendium.shadowdark.properties.Item.rqQwpoeWEqi0ZcYK",
+          "Compendium.shadowdark.properties.Item.K5d1agm6gzaTLr1k"
+        ],
+        "range": "near",
+        "type": "melee",
+        "weaponMastery": false,
+        "predefinedEffects": ""
+      },
+      "type": "Weapon",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "NaoAGwkshXqkDyoV",
+      "effects": [],
+      "folder": "LVzvIhYHieRT4O6q",
+      "img": "icons/weapons/polearms/speartip-simple-stone.webp",
+      "name": "Spear (Obsidian)",
+      "system": {
+        "description": "",
+        "source": {
+          "title": "cursed-scroll-4"
+        },
+        "broken": false,
+        "canBeEquipped": true,
+        "cost": {
+          "cp": 0,
+          "gp": 4,
+          "sp": 0
+        },
+        "equipped": false,
+        "isAmmunition": true,
+        "isPhysical": true,
+        "magicItem": false,
+        "quantity": 1,
+        "slots": {
+          "free_carry": 0,
+          "per_slot": 1,
+          "slots_used": 1
+        },
+        "stashed": false,
+        "ammoClass": "",
+        "baseWeapon": "spear",
+        "bonuses": {
+          "attackBonus": 0,
+          "critical": {
+            "failureThreshold": 1,
+            "multiplier": 2,
+            "successThreshold": 20
+          },
+          "damageBonus": 0,
+          "damageMultiplier": 1
+        },
+        "damage": {
+          "numDice": 1,
+          "oneHanded": "d8",
+          "twoHanded": ""
+        },
+        "properties": [
+          "Compendium.shadowdark.properties.Item.e5RpI0crHweCVt8B",
+          "Compendium.shadowdark.properties.Item.c35ROL1nXwC840kC"
+        ],
+        "range": "near",
+        "type": "melee",
+        "weaponMastery": false,
+        "predefinedEffects": ""
+      },
+      "type": "Weapon",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "P4aAkDkgwR9zcATw",
+      "effects": [],
+      "folder": "LVzvIhYHieRT4O6q",
+      "img": "icons/weapons/staves/staff-animal-bird.webp",
+      "name": "Stave",
+      "system": {
+        "description": "",
+        "source": {
+          "title": "cursed-scroll-3"
+        },
+        "broken": false,
+        "canBeEquipped": true,
+        "cost": {
+          "cp": 0,
+          "gp": 2,
+          "sp": 0
+        },
+        "equipped": false,
+        "isAmmunition": false,
+        "isPhysical": true,
+        "magicItem": false,
+        "quantity": 1,
+        "slots": {
+          "free_carry": 0,
+          "per_slot": 1,
+          "slots_used": 1
+        },
+        "stashed": false,
+        "ammoClass": "",
+        "baseWeapon": "",
+        "bonuses": {
+          "attackBonus": 0,
+          "critical": {
+            "failureThreshold": 1,
+            "multiplier": 2,
+            "successThreshold": 20
+          },
+          "damageBonus": 0,
+          "damageMultiplier": 1
+        },
+        "damage": {
+          "numDice": 1,
+          "oneHanded": "d6",
+          "twoHanded": ""
+        },
+        "properties": [
+          "Compendium.shadowdark.properties.Item.Op1yKvM7uq5pdopr",
+          "Compendium.shadowdark.properties.Item.b6Gm2ULKj2qyy2xJ"
+        ],
+        "range": "close",
+        "type": "melee",
+        "weaponMastery": false,
+        "predefinedEffects": ""
+      },
+      "type": "Weapon",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "TQ0x7zmYfTCykZOh",
+      "effects": [],
+      "folder": "LVzvIhYHieRT4O6q",
+      "img": "icons/weapons/daggers/dagger-straight-stone.webp",
+      "name": "Dagger (Obsidian)",
+      "system": {
+        "description": "",
+        "source": {
+          "title": "cursed-scroll-4"
+        },
+        "broken": false,
+        "canBeEquipped": true,
+        "cost": {
+          "cp": 0,
+          "gp": 3,
+          "sp": 0
+        },
+        "equipped": false,
+        "isAmmunition": false,
+        "isPhysical": true,
+        "magicItem": false,
+        "quantity": 1,
+        "slots": {
+          "free_carry": 0,
+          "per_slot": 1,
+          "slots_used": 1
+        },
+        "stashed": false,
+        "ammoClass": "",
+        "baseWeapon": "dagger",
+        "bonuses": {
+          "attackBonus": 0,
+          "critical": {
+            "failureThreshold": 1,
+            "multiplier": 2,
+            "successThreshold": 20
+          },
+          "damageBonus": 0,
+          "damageMultiplier": 1
+        },
+        "damage": {
+          "numDice": 1,
+          "oneHanded": "d6",
+          "twoHanded": ""
+        },
+        "properties": [
+          "Compendium.shadowdark.properties.Item.e5RpI0crHweCVt8B",
+          "Compendium.shadowdark.properties.Item.rqQwpoeWEqi0ZcYK",
+          "Compendium.shadowdark.properties.Item.c35ROL1nXwC840kC"
+        ],
+        "range": "near",
+        "type": "melee",
+        "weaponMastery": false,
+        "predefinedEffects": ""
+      },
+      "type": "Weapon",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "UfHAWj5weH111Bea",
+      "effects": [],
+      "folder": "LVzvIhYHieRT4O6q",
+      "img": "icons/weapons/bows/shortbow-recurve-blue.webp",
+      "name": "Shortbow",
+      "system": {
+        "description": "",
+        "source": {
+          "title": "core-rules"
+        },
+        "broken": false,
+        "canBeEquipped": true,
+        "cost": {
+          "cp": 0,
+          "gp": 6,
+          "sp": 0
+        },
+        "equipped": false,
+        "isAmmunition": false,
+        "isPhysical": true,
+        "magicItem": false,
+        "quantity": 1,
+        "slots": {
+          "free_carry": 0,
+          "per_slot": 1,
+          "slots_used": 1
+        },
+        "stashed": false,
+        "ammoClass": "arrows",
+        "baseWeapon": "",
+        "bonuses": {
+          "attackBonus": 0,
+          "critical": {
+            "failureThreshold": 1,
+            "multiplier": 2,
+            "successThreshold": 20
+          },
+          "damageBonus": 0,
+          "damageMultiplier": 1
+        },
+        "damage": {
+          "numDice": 1,
+          "oneHanded": "",
+          "twoHanded": "d4",
+          "bonus": 0
+        },
+        "properties": [
+          "Compendium.shadowdark.properties.Item.b6Gm2ULKj2qyy2xJ"
+        ],
+        "range": "far",
+        "type": "ranged",
+        "weaponMastery": false,
+        "attackBonus": 0,
+        "predefinedEffects": ""
+      },
+      "type": "Weapon",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "YFoaXoW5JCM4z768",
+      "effects": [],
+      "folder": "LVzvIhYHieRT4O6q",
+      "img": "icons/weapons/swords/swords-short.webp",
+      "name": "Spear-thrower",
+      "system": {
+        "description": "<p>When used to throw a spear, increase the spear's range to far.</p>",
+        "source": {
+          "title": "cursed-scroll-4"
+        },
+        "broken": false,
+        "canBeEquipped": true,
+        "cost": {
+          "cp": 0,
+          "gp": 2,
+          "sp": 0
+        },
+        "equipped": true,
+        "isAmmunition": false,
+        "isPhysical": true,
+        "magicItem": false,
+        "quantity": 1,
+        "slots": {
+          "free_carry": 0,
+          "per_slot": 1,
+          "slots_used": 1
+        },
+        "stashed": false,
+        "ammoClass": "spear-(obsidian)",
+        "baseWeapon": "",
+        "bonuses": {
+          "attackBonus": 0,
+          "critical": {
+            "failureThreshold": 1,
+            "multiplier": 2,
+            "successThreshold": 20
+          },
+          "damageBonus": 0,
+          "damageMultiplier": 1
+        },
+        "damage": {
+          "numDice": 1,
+          "oneHanded": "d8",
+          "twoHanded": ""
+        },
+        "properties": [
+          "Compendium.shadowdark.properties.Item.c35ROL1nXwC840kC"
+        ],
+        "range": "far",
+        "type": "ranged",
+        "weaponMastery": false,
+        "predefinedEffects": ""
+      },
+      "type": "Weapon",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "ZAWTt3ORcrZRXgfQ",
+      "effects": [],
+      "folder": "LVzvIhYHieRT4O6q",
+      "img": "icons/weapons/clubs/club-simple-stone-black.webp",
+      "name": "Club (Obsidian)",
+      "system": {
+        "description": "",
+        "source": {
+          "title": "cursed-scroll-4"
+        },
+        "broken": false,
+        "canBeEquipped": true,
+        "cost": {
+          "cp": 0,
+          "gp": 5,
+          "sp": 0
+        },
+        "equipped": false,
+        "isAmmunition": false,
+        "isPhysical": true,
+        "magicItem": false,
+        "quantity": 1,
+        "slots": {
+          "free_carry": 0,
+          "per_slot": 1,
+          "slots_used": 1
+        },
+        "stashed": false,
+        "ammoClass": "",
+        "baseWeapon": "club",
+        "bonuses": {
+          "attackBonus": 0,
+          "critical": {
+            "failureThreshold": 1,
+            "multiplier": 2,
+            "successThreshold": 20
+          },
+          "damageBonus": 0,
+          "damageMultiplier": 1
+        },
+        "damage": {
+          "numDice": 1,
+          "oneHanded": "d6",
+          "twoHanded": ""
+        },
+        "properties": [
+          "Compendium.shadowdark.properties.Item.e5RpI0crHweCVt8B"
+        ],
+        "range": "close",
+        "type": "melee",
+        "weaponMastery": false,
+        "predefinedEffects": ""
+      },
+      "type": "Weapon",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "ZPUhNMmwXXrtbCXi",
+      "effects": [],
+      "folder": "LVzvIhYHieRT4O6q",
+      "img": "icons/weapons/swords/sword-guard.webp",
+      "name": "Longsword",
+      "system": {
+        "description": "",
+        "source": {
+          "title": "core-rules"
+        },
+        "broken": false,
+        "canBeEquipped": true,
+        "cost": {
+          "cp": 0,
+          "gp": 9,
+          "sp": 0
+        },
+        "equipped": false,
+        "isAmmunition": false,
+        "isPhysical": true,
+        "magicItem": false,
+        "quantity": 1,
+        "slots": {
+          "free_carry": 0,
+          "per_slot": 1,
+          "slots_used": 1
+        },
+        "stashed": false,
+        "ammoClass": "",
+        "baseWeapon": "",
+        "bonuses": {
+          "attackBonus": 0,
+          "critical": {
+            "failureThreshold": 1,
+            "multiplier": 2,
+            "successThreshold": 20
+          },
+          "damageBonus": 0,
+          "damageMultiplier": 1
+        },
+        "damage": {
+          "numDice": 1,
+          "oneHanded": "d8",
+          "twoHanded": "",
+          "bonus": 0
+        },
+        "properties": [],
+        "range": "close",
+        "type": "melee",
+        "weaponMastery": false,
+        "attackBonus": 0,
+        "predefinedEffects": ""
+      },
+      "type": "Weapon",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "brIFMH0sOVmqX02N",
+      "effects": [],
+      "folder": "LVzvIhYHieRT4O6q",
+      "img": "icons/weapons/polearms/spear-hooked-double.webp",
+      "name": "Spear",
+      "system": {
+        "description": "",
+        "source": {
+          "title": "core-rules"
+        },
+        "broken": false,
+        "canBeEquipped": true,
+        "cost": {
+          "cp": 0,
+          "gp": 0,
+          "sp": 5
+        },
+        "equipped": false,
+        "isAmmunition": true,
+        "isPhysical": true,
+        "magicItem": false,
+        "quantity": 1,
+        "slots": {
+          "free_carry": 0,
+          "per_slot": 1,
+          "slots_used": 1
+        },
+        "stashed": false,
+        "ammoClass": "",
+        "baseWeapon": "",
+        "bonuses": {
+          "attackBonus": 0,
+          "critical": {
+            "failureThreshold": 1,
+            "multiplier": 2,
+            "successThreshold": 20
+          },
+          "damageBonus": 0,
+          "damageMultiplier": 1
+        },
+        "damage": {
+          "numDice": 1,
+          "oneHanded": "d6",
+          "twoHanded": "",
+          "bonus": 0
+        },
+        "properties": [
+          "Compendium.shadowdark.properties.Item.c35ROL1nXwC840kC"
+        ],
+        "range": "near",
+        "type": "melee",
+        "weaponMastery": false,
+        "attackBonus": 0,
+        "predefinedEffects": ""
+      },
+      "type": "Weapon",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "dILnVh0uKk3lRjbH",
+      "effects": [],
+      "folder": "LVzvIhYHieRT4O6q",
+      "img": "icons/weapons/swords/swords-short.webp",
+      "name": "Boomerang",
+      "system": {
+        "description": "",
+        "source": {
+          "title": "cursed-scroll-4"
+        },
+        "broken": false,
+        "canBeEquipped": true,
+        "cost": {
+          "cp": 0,
+          "gp": 3,
+          "sp": 0
+        },
+        "equipped": false,
+        "isAmmunition": false,
+        "isPhysical": true,
+        "magicItem": false,
+        "quantity": 1,
+        "slots": {
+          "free_carry": 0,
+          "per_slot": 1,
+          "slots_used": 1
+        },
+        "stashed": false,
+        "ammoClass": "",
+        "baseWeapon": "",
+        "bonuses": {
+          "attackBonus": 0,
+          "critical": {
+            "failureThreshold": 1,
+            "multiplier": 2,
+            "successThreshold": 20
+          },
+          "damageBonus": 0,
+          "damageMultiplier": 1
+        },
+        "damage": {
+          "numDice": 1,
+          "oneHanded": "d4",
+          "twoHanded": ""
+        },
+        "properties": [
+          "Compendium.shadowdark.properties.Item.e5RpI0crHweCVt8B",
+          "Compendium.shadowdark.properties.Item.R9rw4pKdIHfJJoyJ"
+        ],
+        "range": "near",
+        "type": "ranged",
+        "weaponMastery": false,
+        "predefinedEffects": ""
+      },
+      "type": "Weapon",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "eeVEJexfirwWzOVu",
+      "effects": [],
+      "folder": "LVzvIhYHieRT4O6q",
+      "img": "icons/weapons/crossbows/crossbow-purple.webp",
+      "name": "Crossbow",
+      "system": {
+        "description": "",
+        "source": {
+          "title": "core-rules"
+        },
+        "broken": false,
+        "canBeEquipped": true,
+        "cost": {
+          "cp": 0,
+          "gp": 8,
+          "sp": 0
+        },
+        "equipped": false,
+        "isAmmunition": false,
+        "isPhysical": true,
+        "magicItem": false,
+        "quantity": 1,
+        "slots": {
+          "free_carry": 0,
+          "per_slot": 1,
+          "slots_used": 1
+        },
+        "stashed": false,
+        "ammoClass": "crossbow-bolts",
+        "baseWeapon": "",
+        "bonuses": {
+          "attackBonus": 0,
+          "critical": {
+            "failureThreshold": 1,
+            "multiplier": 2,
+            "successThreshold": 20
+          },
+          "damageBonus": 0,
+          "damageMultiplier": 1
+        },
+        "damage": {
+          "numDice": 1,
+          "oneHanded": "",
+          "twoHanded": "d6",
+          "bonus": 0
+        },
+        "properties": [
+          "Compendium.shadowdark.properties.Item.HyqHR9AhIDkm4La9",
+          "Compendium.shadowdark.properties.Item.b6Gm2ULKj2qyy2xJ"
+        ],
+        "range": "far",
+        "type": "ranged",
+        "weaponMastery": false,
+        "attackBonus": 0,
+        "predefinedEffects": ""
+      },
+      "type": "Weapon",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "eqUuf9OGupuGPsBM",
+      "effects": [],
+      "folder": "LVzvIhYHieRT4O6q",
+      "img": "icons/weapons/swords/greatsword-crossguard-flanged-purple.webp",
+      "name": "Greatsword",
+      "system": {
+        "description": "",
+        "source": {
+          "title": "core-rules"
+        },
+        "broken": false,
+        "canBeEquipped": true,
+        "cost": {
+          "cp": 0,
+          "gp": 12,
+          "sp": 0
+        },
+        "equipped": false,
+        "isAmmunition": false,
+        "isPhysical": true,
+        "magicItem": false,
+        "quantity": 1,
+        "slots": {
+          "free_carry": 0,
+          "per_slot": 1,
+          "slots_used": 2
+        },
+        "stashed": false,
+        "ammoClass": "",
+        "baseWeapon": "",
+        "bonuses": {
+          "attackBonus": 0,
+          "critical": {
+            "failureThreshold": 1,
+            "multiplier": 2,
+            "successThreshold": 20
+          },
+          "damageBonus": 0,
+          "damageMultiplier": 1
+        },
+        "damage": {
+          "numDice": 1,
+          "oneHanded": "",
+          "twoHanded": "d12",
+          "bonus": 0
+        },
+        "properties": [
+          "Compendium.shadowdark.properties.Item.b6Gm2ULKj2qyy2xJ"
+        ],
+        "range": "close",
+        "type": "melee",
+        "weaponMastery": false,
+        "attackBonus": 0,
+        "predefinedEffects": ""
+      },
+      "type": "Weapon",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "iMu2tHuqGfJ7XjsS",
+      "effects": [],
+      "folder": "LVzvIhYHieRT4O6q",
+      "img": "icons/weapons/thrown/bolas-steel.webp",
+      "name": "Bolas",
+      "system": {
+        "description": "",
+        "source": {
+          "title": "cursed-scroll-2",
+          "page": 0
+        },
+        "broken": false,
+        "canBeEquipped": true,
+        "cost": {
+          "cp": 0,
+          "gp": 2,
+          "sp": 0
+        },
+        "equipped": false,
+        "isAmmunition": false,
+        "isPhysical": true,
+        "magicItem": false,
+        "quantity": 1,
+        "slots": {
+          "free_carry": 0,
+          "per_slot": 1,
+          "slots_used": 1
+        },
+        "stashed": false,
+        "ammoClass": "",
+        "baseWeapon": "",
+        "bonuses": {
+          "attackBonus": 0,
+          "critical": {
+            "failureThreshold": 1,
+            "multiplier": 2,
+            "successThreshold": 20
+          },
+          "damageBonus": 0,
+          "damageMultiplier": 1
+        },
+        "damage": {
+          "numDice": 1,
+          "oneHanded": "",
+          "twoHanded": ""
+        },
+        "properties": [
+          "Compendium.shadowdark.properties.Item.98zYioBHqik74KBV"
+        ],
+        "range": "near",
+        "type": "ranged",
+        "weaponMastery": false,
+        "predefinedEffects": ""
+      },
+      "type": "Weapon",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "jGZyVuFJnW7QcBFX",
+      "effects": [],
+      "folder": "LVzvIhYHieRT4O6q",
+      "img": "icons/weapons/maces/mace-round-ornate-purple.webp",
+      "name": "Mace",
+      "system": {
+        "description": "",
+        "source": {
+          "title": "core-rules"
+        },
+        "broken": false,
+        "canBeEquipped": true,
+        "cost": {
+          "cp": 0,
+          "gp": 5,
+          "sp": 0
+        },
+        "equipped": false,
+        "isAmmunition": false,
+        "isPhysical": true,
+        "magicItem": false,
+        "quantity": 1,
+        "slots": {
+          "free_carry": 0,
+          "per_slot": 1,
+          "slots_used": 1
+        },
+        "stashed": false,
+        "ammoClass": "",
+        "baseWeapon": "",
+        "bonuses": {
+          "attackBonus": 0,
+          "critical": {
+            "failureThreshold": 1,
+            "multiplier": 2,
+            "successThreshold": 20
+          },
+          "damageBonus": 0,
+          "damageMultiplier": 1
+        },
+        "damage": {
+          "numDice": 1,
+          "oneHanded": "d6",
+          "twoHanded": "",
+          "bonus": 0
+        },
+        "properties": [],
+        "range": "close",
+        "type": "melee",
+        "weaponMastery": false,
+        "attackBonus": 0,
+        "predefinedEffects": ""
+      },
+      "type": "Weapon",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "sDHZZx1xaCRPmhXY",
+      "effects": [],
+      "folder": "LVzvIhYHieRT4O6q",
+      "img": "icons/weapons/thrown/shuriken-blue.webp",
+      "name": "Shuriken",
+      "system": {
+        "description": "",
+        "source": {
+          "title": "cursed-scroll-2",
+          "page": 0
+        },
+        "broken": false,
+        "canBeEquipped": true,
+        "cost": {
+          "cp": 0,
+          "gp": 1,
+          "sp": 0
+        },
+        "equipped": false,
+        "isAmmunition": false,
+        "isPhysical": true,
+        "magicItem": false,
+        "quantity": 1,
+        "slots": {
+          "free_carry": 0,
+          "per_slot": 1,
+          "slots_used": 1
+        },
+        "stashed": false,
+        "ammoClass": "",
+        "baseWeapon": "",
+        "bonuses": {
+          "attackBonus": 0,
+          "critical": {
+            "failureThreshold": 1,
+            "multiplier": 2,
+            "successThreshold": 20
+          },
+          "damageBonus": 0,
+          "damageMultiplier": 1
+        },
+        "damage": {
+          "numDice": 1,
+          "oneHanded": "d4",
+          "twoHanded": ""
+        },
+        "properties": [
+          "Compendium.shadowdark.properties.Item.M5iKSTKd3UgtZT8K"
+        ],
+        "range": "near",
+        "type": "ranged",
+        "weaponMastery": false,
+        "predefinedEffects": ""
+      },
+      "type": "Weapon",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "z98LNu4yOIe1B1eg",
+      "effects": [],
+      "folder": "LVzvIhYHieRT4O6q",
+      "img": "icons/weapons/hammers/hammer-war-rounding.webp",
+      "name": "Warhammer",
+      "system": {
+        "description": "",
+        "source": {
+          "title": "core-rules"
+        },
+        "broken": false,
+        "canBeEquipped": true,
+        "cost": {
+          "cp": 0,
+          "gp": 10,
+          "sp": 0
+        },
+        "equipped": false,
+        "isAmmunition": false,
+        "isPhysical": true,
+        "magicItem": false,
+        "quantity": 1,
+        "slots": {
+          "free_carry": 0,
+          "per_slot": 1,
+          "slots_used": 1
+        },
+        "stashed": false,
+        "ammoClass": "",
+        "baseWeapon": "",
+        "bonuses": {
+          "attackBonus": 0,
+          "critical": {
+            "failureThreshold": 1,
+            "multiplier": 2,
+            "successThreshold": 20
+          },
+          "damageBonus": 0,
+          "damageMultiplier": 1
+        },
+        "damage": {
+          "numDice": 1,
+          "oneHanded": "",
+          "twoHanded": "d10",
+          "bonus": 0
+        },
+        "properties": [
+          "Compendium.shadowdark.properties.Item.b6Gm2ULKj2qyy2xJ"
+        ],
+        "range": "close",
+        "type": "melee",
+        "weaponMastery": false,
+        "attackBonus": 0,
+        "predefinedEffects": ""
+      },
+      "type": "Weapon",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    }
+  ]
+}

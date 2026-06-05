@@ -1,0 +1,958 @@
+{
+  "schema_version": "1.0.0",
+  "name": "Shadowdark-Compatible Monster Naming Lexicon",
+  "description": "A tag-based monster naming lexicon for generating original fantasy monster names using creature tags and monster level. Designed for private GM tooling and Codex implementation.",
+  "usage_notes": [
+    "Select one or more monster tags.",
+    "Choose 1-2 dominant tags for the main name components.",
+    "Use level_modifiers to adjust title intensity by monster level.",
+    "Use multi_tag_blends first when an exact tag combination exists.",
+    "Otherwise combine prefix + creature_word + optional suffix/title from selected tags.",
+    "Avoid using the same exact name repeatedly within a campaign.",
+    "Generated names should be original and should not reproduce copyrighted monster names from published books."
+  ],
+  "generation_patterns": [
+    "{prefix} {creature_word}",
+    "{prefix}{compound_connector}{creature_word}",
+    "{descriptor} {creature_word}",
+    "{level_title} {prefix} {creature_word}",
+    "{prefix} {creature_word} {suffix}",
+    "{proper_name}'s {creature_word}",
+    "{place_name} {creature_word}",
+    "{prefix} {creature_word} of {domain}"
+  ],
+  "compound_connectors": [
+    "",
+    "-"
+  ],
+  "level_modifiers": {
+    "1-2": {
+      "tier": "minor",
+      "titles": [
+        "Lesser",
+        "Young",
+        "Common",
+        "Wretched",
+        "Lowly",
+        "Half-Grown",
+        "Scrawny",
+        "Feral"
+      ],
+      "style_guidance": "Names should feel local, dangerous, but not legendary."
+    },
+    "3-4": {
+      "tier": "dangerous",
+      "titles": [
+        "Hunter",
+        "Stalker",
+        "Brute",
+        "Maw",
+        "Ravager",
+        "Howler",
+        "Slayer",
+        "Fang"
+      ],
+      "style_guidance": "Names should feel like known threats with territory, habits, or reputation."
+    },
+    "5-6": {
+      "tier": "elite",
+      "titles": [
+        "Dread",
+        "Ancient",
+        "Elder",
+        "Lord",
+        "Matron",
+        "Marked",
+        "Doom",
+        "Graveborn"
+      ],
+      "style_guidance": "Names should feel fearsome, rare, and memorable."
+    },
+    "7-8": {
+      "tier": "legendary",
+      "titles": [
+        "Tyrant",
+        "King",
+        "Queen",
+        "Matriarch",
+        "Patriarch",
+        "Crowned",
+        "Deathless",
+        "Blasphemous"
+      ],
+      "style_guidance": "Names should feel boss-level, mythic, or tied to old legends."
+    },
+    "9-10": {
+      "tier": "apex",
+      "titles": [
+        "Primordial",
+        "World-Eater",
+        "Deathlord",
+        "Doomsire",
+        "God-Cursed",
+        "Star-Scourge",
+        "King-Beyond-Death",
+        "The Last"
+      ],
+      "style_guidance": "Names should feel campaign-defining, prophetic, ancient, or apocalyptic."
+    }
+  },
+  "tags": {
+    "aberration": {
+      "prefixes": [
+        "Void",
+        "Warp",
+        "Crooked",
+        "Many-Eyed",
+        "Twisted",
+        "Unmade",
+        "Fleshbound",
+        "Starfallen",
+        "Deepborn",
+        "Malformed",
+        "Gibbering",
+        "Inside-Out"
+      ],
+      "creature_words": [
+        "Horror",
+        "Spawn",
+        "Thing",
+        "Watcher",
+        "Devourer",
+        "Crawler",
+        "Maw",
+        "Lurker",
+        "Oracle",
+        "Tangle"
+      ],
+      "suffixes": [
+        "of the Void",
+        "from Beyond",
+        "of Broken Flesh",
+        "Without Shape",
+        "of Impossible Angles",
+        "Below the Mind"
+      ],
+      "domains": [
+        "Broken Stars",
+        "the Deep Below",
+        "the Blind Gate",
+        "the Unmade Flesh"
+      ]
+    },
+    "beast": {
+      "prefixes": [
+        "Dire",
+        "Razor",
+        "Blood",
+        "Iron",
+        "Savage",
+        "Feral",
+        "Red",
+        "Night",
+        "Grey",
+        "Hookclaw"
+      ],
+      "creature_words": [
+        "Wolf",
+        "Boar",
+        "Cat",
+        "Hound",
+        "Stalker",
+        "Raptor",
+        "Maw",
+        "Fang",
+        "Prowler"
+      ],
+      "suffixes": [
+        "of the Old Wood",
+        "of the Blood Trail",
+        "that Hunts by Moonlight",
+        "of the High Crags"
+      ],
+      "domains": [
+        "the Old Wood",
+        "the Red Hills",
+        "the Moonlit Track",
+        "the Briarlands"
+      ]
+    },
+    "construct": {
+      "prefixes": [
+        "Iron",
+        "Bronze",
+        "Clockwork",
+        "Runic",
+        "Forged",
+        "Ancient",
+        "Stone",
+        "Brass",
+        "Glyph",
+        "Ashen"
+      ],
+      "creature_words": [
+        "Guardian",
+        "Sentinel",
+        "Warden",
+        "Automaton",
+        "Golem",
+        "Keeper",
+        "Servitor",
+        "Engine"
+      ],
+      "suffixes": [
+        "of the Sealed Gate",
+        "of the Dead Forge",
+        "That Still Obeys",
+        "of the Last Command"
+      ],
+      "domains": [
+        "the Sealed Gate",
+        "the Dead Forge",
+        "the Last Workshop",
+        "the Rune Vault"
+      ]
+    },
+    "dragon": {
+      "prefixes": [
+        "Ash",
+        "Storm",
+        "Ember",
+        "Night",
+        "Dread",
+        "Frost",
+        "Crimson",
+        "Ancient",
+        "Goldscale",
+        "Blackwing"
+      ],
+      "creature_words": [
+        "Drake",
+        "Wyrm",
+        "Dragon",
+        "Tyrant",
+        "Serpent",
+        "Wing",
+        "Flame"
+      ],
+      "suffixes": [
+        "of the Hoard",
+        "Below the Mountain",
+        "of Cinders",
+        "Whose Breath is Ruin"
+      ],
+      "domains": [
+        "Cinders",
+        "the Hoard-Mountain",
+        "the Burning Crown",
+        "the Storm Peaks"
+      ]
+    },
+    "elemental": {
+      "prefixes": [
+        "Ember",
+        "Cinder",
+        "Storm",
+        "Stone",
+        "Frost",
+        "Flood",
+        "Ash",
+        "Thunder",
+        "Glass",
+        "Magma"
+      ],
+      "creature_words": [
+        "Spirit",
+        "Surge",
+        "Warden",
+        "Rager",
+        "Form",
+        "Caller",
+        "Tempest",
+        "Heart"
+      ],
+      "suffixes": [
+        "of Living Flame",
+        "of the Deep Stone",
+        "of the Black Storm",
+        "That Wears the Weather"
+      ],
+      "domains": [
+        "Living Flame",
+        "the Deep Stone",
+        "the Black Storm",
+        "the Drowned Earth"
+      ]
+    },
+    "fey": {
+      "prefixes": [
+        "Moon",
+        "Thorn",
+        "Silver",
+        "Whispering",
+        "Gloaming",
+        "Briar",
+        "Merry",
+        "Wild",
+        "Glass",
+        "Honeyed"
+      ],
+      "creature_words": [
+        "Knight",
+        "Dancer",
+        "Prince",
+        "Stag",
+        "Courtier",
+        "Sprite",
+        "Bride",
+        "Jester",
+        "Hound"
+      ],
+      "suffixes": [
+        "of the Thorn Court",
+        "Under the Hill",
+        "of the False Moon",
+        "Who Laughs Last"
+      ],
+      "domains": [
+        "the Thorn Court",
+        "the False Moon",
+        "the Briar Door",
+        "the Summer Grave"
+      ]
+    },
+    "fiend": {
+      "prefixes": [
+        "Hell",
+        "Ashen",
+        "Infernal",
+        "Blight",
+        "Burning",
+        "Soul",
+        "Dread",
+        "Pit",
+        "Chain",
+        "Sin-Eater"
+      ],
+      "creature_words": [
+        "Fiend",
+        "Reaver",
+        "Tormentor",
+        "Devil",
+        "Harvester",
+        "Collector",
+        "Tempter",
+        "Butcher"
+      ],
+      "suffixes": [
+        "of the Pit",
+        "of Broken Oaths",
+        "That Drinks Sin",
+        "from the Red Below"
+      ],
+      "domains": [
+        "the Pit",
+        "Broken Oaths",
+        "the Red Below",
+        "the Chain Furnace"
+      ]
+    },
+    "fungus": {
+      "prefixes": [
+        "Rot",
+        "Spore",
+        "Mold",
+        "Pale",
+        "Blooming",
+        "Fester",
+        "Mycelial",
+        "Mildew",
+        "Cap-Crowned"
+      ],
+      "creature_words": [
+        "Walker",
+        "Bloom",
+        "Thing",
+        "Growth",
+        "Husk",
+        "Seeder",
+        "Puff",
+        "Cluster"
+      ],
+      "suffixes": [
+        "of the Wet Dark",
+        "of the Spore Crypt",
+        "That Blooms in Corpses",
+        "of the Mold Throne"
+      ],
+      "domains": [
+        "the Wet Dark",
+        "the Spore Crypt",
+        "the Mold Throne",
+        "the Deep Loam"
+      ]
+    },
+    "giant": {
+      "prefixes": [
+        "Stone",
+        "Hill",
+        "Storm",
+        "Mountain",
+        "Iron",
+        "Ancient",
+        "Thunder",
+        "Boulder",
+        "Mossback"
+      ],
+      "creature_words": [
+        "Giant",
+        "Brute",
+        "Crusher",
+        "Titan",
+        "Colossus",
+        "Strider",
+        "Breaker"
+      ],
+      "suffixes": [
+        "of the High Crags",
+        "Below the Thunderhead",
+        "Who Breaks Gates",
+        "of the Old Hills"
+      ],
+      "domains": [
+        "the High Crags",
+        "the Old Hills",
+        "the Thunderhead",
+        "the Broken Gate"
+      ]
+    },
+    "humanoid": {
+      "prefixes": [
+        "Grim",
+        "Red-Hand",
+        "Blacktooth",
+        "Ashcloak",
+        "Bone-Masked",
+        "Rustblade",
+        "Wild-Eyed",
+        "Scarred",
+        "Hooded"
+      ],
+      "creature_words": [
+        "Bandit",
+        "Cultist",
+        "Raider",
+        "Acolyte",
+        "Champion",
+        "Scout",
+        "Witch",
+        "Knave",
+        "Warrior"
+      ],
+      "suffixes": [
+        "of the Red Hand",
+        "of the Broken Knife",
+        "Who Keeps the Old Rite",
+        "of the Ashen Road"
+      ],
+      "domains": [
+        "the Red Hand",
+        "the Broken Knife",
+        "the Old Rite",
+        "the Ashen Road"
+      ]
+    },
+    "ooze": {
+      "prefixes": [
+        "Black",
+        "Acid",
+        "Hungry",
+        "Creeping",
+        "Tar",
+        "Slithering",
+        "Gelid",
+        "Caustic",
+        "Bone-Slick"
+      ],
+      "creature_words": [
+        "Ooze",
+        "Mass",
+        "Slime",
+        "Blob",
+        "Devourer",
+        "Pudding",
+        "Mire",
+        "Pool"
+      ],
+      "suffixes": [
+        "of the Drain",
+        "Below the Cellar",
+        "That Eats Stone",
+        "of the Alchemist's Grave"
+      ],
+      "domains": [
+        "the Drain",
+        "the Cellar Below",
+        "the Alchemist's Grave",
+        "the Black Cistern"
+      ]
+    },
+    "plant": {
+      "prefixes": [
+        "Thorn",
+        "Bloodroot",
+        "Briar",
+        "Verdant",
+        "Blackvine",
+        "Rooted",
+        "Moss",
+        "Rose-Red",
+        "Hangman's"
+      ],
+      "creature_words": [
+        "Guardian",
+        "Walker",
+        "Bloom",
+        "Tangler",
+        "Warden",
+        "Creeper",
+        "Vine",
+        "Grove"
+      ],
+      "suffixes": [
+        "of the Old Grove",
+        "That Drinks Blood",
+        "of the Thorn Door",
+        "of the Choked Garden"
+      ],
+      "domains": [
+        "the Old Grove",
+        "the Thorn Door",
+        "the Choked Garden",
+        "Bloodroot Hollow"
+      ]
+    },
+    "poison": {
+      "prefixes": [
+        "Venom",
+        "Bile",
+        "Toxic",
+        "Greenfang",
+        "Blackvenom",
+        "Blister",
+        "Gall",
+        "Viper",
+        "Acrid"
+      ],
+      "creature_words": [
+        "Stinger",
+        "Fang",
+        "Spitter",
+        "Biter",
+        "Leech",
+        "Vessel",
+        "Sickener",
+        "Adder"
+      ],
+      "suffixes": [
+        "of the Bitter Well",
+        "Whose Bite Blackens",
+        "of the Venom Pit",
+        "That Leaves No Healer"
+      ],
+      "domains": [
+        "the Bitter Well",
+        "the Venom Pit",
+        "the Blackened Vein",
+        "the Sick Marsh"
+      ]
+    },
+    "shadow": {
+      "prefixes": [
+        "Umbral",
+        "Night",
+        "Gloom",
+        "Black",
+        "Hollow",
+        "Dusk",
+        "Lightless",
+        "Shade",
+        "Nocturne"
+      ],
+      "creature_words": [
+        "Shade",
+        "Wraith",
+        "Lurker",
+        "Stalker",
+        "Phantom",
+        "Whisper",
+        "Silhouette",
+        "Gloam"
+      ],
+      "suffixes": [
+        "of the Last Candle",
+        "Where Light Dies",
+        "of the Black Lantern",
+        "Beyond the Torchlight"
+      ],
+      "domains": [
+        "the Last Candle",
+        "the Black Lantern",
+        "the Lightless Hall",
+        "the Long Dusk"
+      ]
+    },
+    "spider": {
+      "prefixes": [
+        "Web",
+        "Widow",
+        "Silk",
+        "Venom",
+        "Tunnel",
+        "Pale",
+        "Eight-Eyed",
+        "Hairy",
+        "Spinner"
+      ],
+      "creature_words": [
+        "Spider",
+        "Weaver",
+        "Crawler",
+        "Widow",
+        "Hunter",
+        "Spinner",
+        "Skitterer"
+      ],
+      "suffixes": [
+        "of the Hanging Web",
+        "Below the Floorboards",
+        "That Waits Above",
+        "of the Silk Crypt"
+      ],
+      "domains": [
+        "the Hanging Web",
+        "the Silk Crypt",
+        "the Webbed Stair",
+        "the Hollow Rafters"
+      ]
+    },
+    "undead": {
+      "prefixes": [
+        "Grave",
+        "Bone",
+        "Death",
+        "Crypt",
+        "Rotting",
+        "Pale",
+        "Drowned",
+        "Corpse",
+        "Tomb",
+        "Hollow-Eyed"
+      ],
+      "creature_words": [
+        "Walker",
+        "Wight",
+        "Revenant",
+        "Skeleton",
+        "Corpse",
+        "Dead",
+        "Ghoul",
+        "Mourner",
+        "Remnant"
+      ],
+      "suffixes": [
+        "of the Open Grave",
+        "That Would Not Rest",
+        "of the Old Crypt",
+        "from the Drowned Tomb"
+      ],
+      "domains": [
+        "the Open Grave",
+        "the Old Crypt",
+        "the Drowned Tomb",
+        "the Bone Chapel"
+      ]
+    }
+  },
+  "multi_tag_blends": {
+    "shadow+dragon": [
+      "Umbral Wyrm",
+      "Nightscale Dragon",
+      "Dusk Tyrant",
+      "Lightless Drake",
+      "Blackwing Wyrm"
+    ],
+    "undead+spider": [
+      "Crypt Weaver",
+      "Bone Widow",
+      "Grave Crawler",
+      "Corpse-Silk Spider",
+      "Tombweb Skitterer"
+    ],
+    "plant+poison": [
+      "Venomthorn Warden",
+      "Blackroot Seeder",
+      "Briarblight Walker",
+      "Gallbloom Tangler",
+      "Viper-Vine Creeper"
+    ],
+    "fiend+giant": [
+      "Infernal Titan",
+      "Pit Colossus",
+      "Hellcrusher",
+      "Chain-Horn Giant",
+      "Brimstone Brute"
+    ],
+    "fungus+undead": [
+      "Rot Husk",
+      "Spore Revenant",
+      "Grave Bloom",
+      "Mold-Corpse Walker",
+      "Mycelial Dead"
+    ],
+    "aberration+ooze": [
+      "Warp Slime",
+      "Void Ooze",
+      "Many-Mawed Mass",
+      "Unmade Pudding",
+      "Fleshslick Horror"
+    ],
+    "construct+undead": [
+      "Bone Golem",
+      "Crypt Automaton",
+      "Deathless Sentinel",
+      "Tomb-Forged Warden",
+      "Grave-Iron Keeper"
+    ],
+    "elemental+dragon": [
+      "Ember Wyrm",
+      "Stormscale Drake",
+      "Cinder Dragon",
+      "Frostheart Serpent",
+      "Thunderwing Tyrant"
+    ],
+    "fey+plant": [
+      "Briar Courtier",
+      "Moonroot Dancer",
+      "Thorn Stag",
+      "Rose-Red Knight",
+      "Gloaming Bloom"
+    ],
+    "beast+shadow": [
+      "Dusk Hound",
+      "Gloomfang Prowler",
+      "Night Cat",
+      "Black-Furred Stalker",
+      "Umbral Maw"
+    ],
+    "beast+poison": [
+      "Venomfang Hound",
+      "Bile Boar",
+      "Greenfang Raptor",
+      "Toxic Maw",
+      "Acrid Stalker"
+    ],
+    "humanoid+fiend": [
+      "Pit Cultist",
+      "Ashcloak Tempter",
+      "Red-Hand Tormentor",
+      "Hellmarked Acolyte",
+      "Chain-Bound Knave"
+    ],
+    "humanoid+undead": [
+      "Pale Raider",
+      "Gravebound Cultist",
+      "Corpse Knight",
+      "Dead-Eyed Scout",
+      "Tomb-Masked Warrior"
+    ],
+    "spider+poison": [
+      "Venom Widow",
+      "Blackvenom Weaver",
+      "Bile Spinner",
+      "Greenfang Skitterer",
+      "Blisterweb Hunter"
+    ],
+    "ooze+poison": [
+      "Caustic Slime",
+      "Bile Ooze",
+      "Blackvenom Mass",
+      "Acrid Devourer",
+      "Toxic Pool"
+    ],
+    "elemental+construct": [
+      "Ember Sentinel",
+      "Storm-Forged Warden",
+      "Stoneheart Golem",
+      "Thunder Engine",
+      "Cinder Automaton"
+    ],
+    "fey+shadow": [
+      "Gloaming Prince",
+      "Dusk Dancer",
+      "Moonless Courtier",
+      "Hollow Stag",
+      "Black Lantern Sprite"
+    ],
+    "aberration+shadow": [
+      "Void Shade",
+      "Many-Eyed Phantom",
+      "Crooked Gloam",
+      "Unmade Lurker",
+      "Warped Silhouette"
+    ]
+  },
+  "proper_name_fragments": {
+    "prefix_syllables": [
+      "Ar",
+      "Bel",
+      "Cor",
+      "Dra",
+      "Esh",
+      "Fen",
+      "Gor",
+      "Hal",
+      "Ir",
+      "Mor",
+      "Neth",
+      "Or",
+      "Rav",
+      "Sil",
+      "Thul",
+      "Vor"
+    ],
+    "suffix_syllables": [
+      "ak",
+      "an",
+      "ath",
+      "ek",
+      "em",
+      "esh",
+      "gor",
+      "ik",
+      "ion",
+      "oth",
+      "rax",
+      "ren",
+      "ul",
+      "uun",
+      "vek",
+      "wyr"
+    ],
+    "examples": [
+      "Vorath",
+      "Nethrax",
+      "Belgor",
+      "Thulvek",
+      "Eshuun"
+    ]
+  },
+  "place_name_fragments": {
+    "adjectives": [
+      "Black",
+      "Old",
+      "Drowned",
+      "Ashen",
+      "Hollow",
+      "Red",
+      "Broken",
+      "Moonlit",
+      "Sunken",
+      "Forgotten"
+    ],
+    "nouns": [
+      "Crypt",
+      "Wood",
+      "Gate",
+      "Marsh",
+      "Hill",
+      "Tower",
+      "Chapel",
+      "Cistern",
+      "Grove",
+      "Road"
+    ],
+    "examples": [
+      "Black Crypt",
+      "Drowned Chapel",
+      "Old Marsh",
+      "Broken Gate",
+      "Sunken Cistern"
+    ]
+  },
+  "implementation_guidance": {
+    "dominant_tag_selection": "If more than two tags are present, prefer the most identity-defining tag as the creature_word source and the most flavorful tag as the prefix source. Example: undead+spider+poison should probably use spider creature_words, undead or poison prefixes, and optional poison suffixes.",
+    "level_usage": "For levels 1-4, use level titles sparingly. For levels 5-10, prepend or append a level title more often to make the name feel more important.",
+    "duplicate_avoidance": "Keep a generated_names table in the app database and reroll or mutate if the same exact name already exists in the campaign.",
+    "mutation_options": [
+      "Swap prefix source tag",
+      "Swap creature_word source tag",
+      "Add level title",
+      "Add suffix",
+      "Use proper name possessive pattern",
+      "Use place name pattern"
+    ]
+  },
+  "sample_outputs": [
+    {
+      "tags": [
+        "undead",
+        "spider"
+      ],
+      "level": 2,
+      "names": [
+        "Lesser Crypt Weaver",
+        "Bone Widow",
+        "Grave Crawler"
+      ]
+    },
+    {
+      "tags": [
+        "shadow",
+        "dragon"
+      ],
+      "level": 8,
+      "names": [
+        "Dusk Tyrant",
+        "Crowned Umbral Wyrm",
+        "Nightscale Dragon of the Last Candle"
+      ]
+    },
+    {
+      "tags": [
+        "plant",
+        "poison"
+      ],
+      "level": 5,
+      "names": [
+        "Dread Venomthorn Warden",
+        "Blackroot Seeder",
+        "Briarblight Walker of the Bitter Well"
+      ]
+    },
+    {
+      "tags": [
+        "fungus",
+        "undead"
+      ],
+      "level": 6,
+      "names": [
+        "Elder Spore Revenant",
+        "Grave Bloom",
+        "Rot Husk That Would Not Rest"
+      ]
+    },
+    {
+      "tags": [
+        "construct",
+        "elemental"
+      ],
+      "level": 4,
+      "names": [
+        "Storm-Forged Warden",
+        "Ember Sentinel",
+        "Stoneheart Golem"
+      ]
+    }
+  ]
+}

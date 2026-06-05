@@ -1,0 +1,397 @@
+{
+  "pack": "shadowdark.properties",
+  "label": "Properties",
+  "folderId": "vFaoMFPGDGlKn4gF",
+  "count": 12,
+  "documents": [
+    {
+      "_id": "98zYioBHqik74KBV",
+      "effects": [],
+      "folder": "vFaoMFPGDGlKn4gF",
+      "img": "icons/sundries/documents/document-torn-diagram-tan.webp",
+      "name": "Bolas",
+      "system": {
+        "description": "<p>When you hit a legged creature the size of a horse or smaller, the target's speed is reduced to close until it frees itself ([[check 15 str]] or DEX check).</p>",
+        "source": {
+          "title": "cursed-scroll-2",
+          "page": 0
+        },
+        "itemType": "weapon",
+        "predefinedEffects": ""
+      },
+      "type": "Property",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "HyqHR9AhIDkm4La9",
+      "effects": [],
+      "folder": "vFaoMFPGDGlKn4gF",
+      "img": "icons/sundries/documents/document-torn-diagram-tan.webp",
+      "name": "Loading",
+      "system": {
+        "description": "<p>You must forgo moving to reload this weapon</p>",
+        "source": {
+          "title": "core-rules"
+        },
+        "itemType": "weapon",
+        "predefinedEffects": ""
+      },
+      "type": "Property",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "K5d1agm6gzaTLr1k",
+      "effects": [],
+      "folder": "vFaoMFPGDGlKn4gF",
+      "img": "icons/sundries/documents/document-torn-diagram-tan.webp",
+      "name": "Lash",
+      "system": {
+        "description": "<p>When you make a ranged attack with this weapon, it does not leave your grasp.</p>",
+        "source": {
+          "title": "cursed-scroll-2",
+          "page": 0
+        },
+        "itemType": "weapon",
+        "predefinedEffects": ""
+      },
+      "type": "Property",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "M5iKSTKd3UgtZT8K",
+      "effects": [],
+      "folder": "vFaoMFPGDGlKn4gF",
+      "img": "icons/sundries/documents/document-torn-diagram-tan.webp",
+      "name": "Shuriken",
+      "system": {
+        "description": "<p>Can be thrown into the ground. Living creatures who step on it take 1 damage and can only move at half speed for 10 rounds.</p>",
+        "source": {
+          "title": "cursed-scroll-2",
+          "page": 0
+        },
+        "itemType": "weapon",
+        "predefinedEffects": ""
+      },
+      "type": "Property",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "Op1yKvM7uq5pdopr",
+      "effects": [],
+      "folder": "vFaoMFPGDGlKn4gF",
+      "img": "icons/sundries/documents/document-torn-diagram-tan.webp",
+      "name": "Sundering",
+      "system": {
+        "description": "<p>When you are hit with a melee attack, you may choose to destroy this weapon or armor to negate all damage from the attack.</p>",
+        "source": {
+          "title": "cursed-scroll-3",
+          "page": 0
+        },
+        "itemType": "weapon",
+        "predefinedEffects": ""
+      },
+      "type": "Property",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "R9rw4pKdIHfJJoyJ",
+      "effects": [],
+      "folder": "vFaoMFPGDGlKn4gF",
+      "img": "icons/sundries/documents/document-torn-diagram-tan.webp",
+      "name": "Returning",
+      "system": {
+        "description": "<p>On a missed ranged attack, this weapon returns to the thrower.</p>",
+        "source": {
+          "title": "cursed-scroll-4"
+        },
+        "itemType": "weapon",
+        "predefinedEffects": ""
+      },
+      "type": "Property",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "b6Gm2ULKj2qyy2xJ",
+      "effects": [],
+      "folder": "vFaoMFPGDGlKn4gF",
+      "img": "icons/sundries/documents/document-torn-diagram-tan.webp",
+      "name": "Two-Handed",
+      "system": {
+        "description": "<p>You must use this weapon with two hands</p>",
+        "source": {
+          "title": "core-rules"
+        },
+        "itemType": "weapon",
+        "predefinedEffects": ""
+      },
+      "type": "Property",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "c35ROL1nXwC840kC",
+      "effects": [],
+      "folder": "vFaoMFPGDGlKn4gF",
+      "img": "icons/sundries/documents/document-torn-diagram-tan.webp",
+      "name": "Thrown",
+      "system": {
+        "description": "<p>You may throw this weapon to make a ranged attack with it using STR or DEX</p>",
+        "source": {
+          "title": "core-rules"
+        },
+        "itemType": "weapon",
+        "predefinedEffects": ""
+      },
+      "type": "Property",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "e5RpI0crHweCVt8B",
+      "effects": [],
+      "folder": "vFaoMFPGDGlKn4gF",
+      "img": "icons/sundries/documents/document-torn-diagram-tan.webp",
+      "name": "Breakable",
+      "system": {
+        "description": "<p>This weapon breaks on a natural 1 attack roll.</p>",
+        "source": {
+          "title": "cursed-scroll-4"
+        },
+        "itemType": "weapon",
+        "predefinedEffects": ""
+      },
+      "type": "Property",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "qEIYaQ9j2EUmSrx6",
+      "effects": [],
+      "folder": "vFaoMFPGDGlKn4gF",
+      "img": "icons/sundries/documents/document-torn-diagram-tan.webp",
+      "name": "Versatile",
+      "system": {
+        "description": "<p>You can use this weapon with one or two hands. Use the higher damage die if you’re wielding it with two</p>",
+        "source": {
+          "title": "core-rules"
+        },
+        "itemType": "weapon",
+        "predefinedEffects": ""
+      },
+      "type": "Property",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "rqQwpoeWEqi0ZcYK",
+      "effects": [],
+      "folder": "vFaoMFPGDGlKn4gF",
+      "img": "icons/sundries/documents/document-torn-diagram-tan.webp",
+      "name": "Finesse",
+      "system": {
+        "description": "<p>You can use your Strength or Dexterity when attacking with this weapon</p>",
+        "source": {
+          "title": "core-rules"
+        },
+        "itemType": "weapon",
+        "predefinedEffects": ""
+      },
+      "type": "Property",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    },
+    {
+      "_id": "vobaPJfoZ1e50eab",
+      "effects": [],
+      "folder": "vFaoMFPGDGlKn4gF",
+      "img": "icons/sundries/documents/document-torn-diagram-tan.webp",
+      "name": "Blowgun",
+      "system": {
+        "description": "<p>Firing this weapon from hiding doesn't reveal your position.</p>",
+        "source": {
+          "title": "cursed-scroll-2",
+          "page": 0
+        },
+        "itemType": "weapon",
+        "predefinedEffects": ""
+      },
+      "type": "Property",
+      "_stats": {
+        "coreVersion": "13.351",
+        "systemId": null,
+        "systemVersion": null,
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "sort": 0,
+      "ownership": {
+        "default": 0
+      },
+      "flags": {}
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+# Python/runtime artifacts
+.venv/
+.venv.old-broken/
+.python/
+__pycache__/
+*.py[cod]
+
+# Streamlit/local logs
+*.log
+streamlit.err.log
+streamlit.log
+
+# Local app data and generated exports
+shadowdark_forge.sqlite3
+exports/
+github-upload-shadowdark-forge-*.zip
+
+# Build outputs
+*.exe
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

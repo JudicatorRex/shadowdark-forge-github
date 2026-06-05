@@ -1,0 +1,127 @@
+{
+  "magic_weapon_generation_rules": {
+    "source": "Shadowdark Item creation rules.pdf, pages 292-293",
+    "generation_order": [
+      "weapon_type",
+      "weapon_bonus",
+      "weapon_feature",
+      "weapon_benefit",
+      "optional_weapon_curse",
+      "name",
+      "description"
+    ],
+    "weapon_type": {
+      "die": "d20",
+      "table": [
+        { "range": [1, 1], "result": "Arrows (2d6)" },
+        { "range": [2, 3], "result": "Bastard sword" },
+        { "range": [4, 4], "result": "Club" },
+        { "range": [5, 5], "result": "Crossbow" },
+        { "range": [6, 6], "result": "Crossbow bolts (2d6)" },
+        { "range": [7, 8], "result": "Dagger" },
+        { "range": [9, 9], "result": "Greataxe" },
+        { "range": [10, 10], "result": "Greatsword" },
+        { "range": [11, 11], "result": "Javelin" },
+        { "range": [12, 12], "result": "Longbow" },
+        { "range": [13, 14], "result": "Longsword" },
+        { "range": [15, 15], "result": "Mace" },
+        { "range": [16, 16], "result": "Shortbow" },
+        { "range": [17, 18], "result": "Shortsword" },
+        { "range": [19, 19], "result": "Staff" },
+        { "range": [20, 20], "result": "Warhammer" }
+      ]
+    },
+    "weapon_bonus": {
+      "die": "2d6",
+      "table": [
+        { "range": [2, 3], "bonus": 0 },
+        { "range": [4, 9], "bonus": 1 },
+        { "range": [10, 11], "bonus": 2 },
+        { "range": [12, 12], "bonus": 3 }
+      ]
+    },
+    "weapon_feature": {
+      "die": "d20",
+      "table": [
+        "Trails sparkles",
+        "Starmetal",
+        "Rusted and chipped",
+        "Gem in pommel/handle",
+        "Drips green ichor",
+        "Moon motif and silvered",
+        "Galaxies swirl on surface",
+        "Ironwood",
+        "Rune-scribed",
+        "Faint, ghostly aura",
+        "Inlaid with gold",
+        "Trails incense",
+        "Studded with gemstones",
+        "Sparks dance on surface",
+        "Shaped like an animal",
+        "Carved from granite",
+        "Dragonbone hardware",
+        "Whispers in a language",
+        "Drips ocean water",
+        "Turns blood to rose petals"
+      ]
+    },
+    "weapon_benefit": {
+      "die": "d12",
+      "table": [
+        "Can cut or smash through any material",
+        "Once per day, ignites for 5 rounds and deals +1d4 damage",
+        "DC 15 CHA check to command a wild animal within far",
+        "Beheads enemy on a critical hit",
+        "On hit, learn the creature's True Name",
+        "Shoots a near-range energy bolt with DEX for 1d6 damage",
+        "Once per day, deflect a melee attack that would hit",
+        "Regain 1d6 HP when you slay a creature",
+        "Advantage on initiative rolls",
+        "Has thrown property, near distance, and returns",
+        "Double damage to selected enemy type: undead, demons, or dragons",
+        "Reroll natural 1s once each when attacking with this weapon"
+      ]
+    },
+    "weapon_curse": {
+      "die": "d12",
+      "optional": true,
+      "recommended_chance": {
+        "normal_magic_weapon": "25%",
+        "fabulous_weapon": "40%",
+        "legendary_weapon": "60%"
+      },
+      "table": [
+        "Cannot see one creature type: undead, demons, snakes, or spiders",
+        "Compelled to swallow all gemstones on sight",
+        "Must burn a straw doll daily or weapon temporarily loses magic",
+        "Any light source held immediately extinguishes",
+        "Must loudly praise a god whenever seeing its symbol",
+        "Venomous creatures always target wielder",
+        "Turns into a rat every day at midnight for one hour",
+        "Swimming checks are always extreme, DC 18",
+        "Burned by the touch of gold",
+        "Must bathe weapon in blood daily or it temporarily loses magic",
+        "Cannot wear armor while wielding this weapon",
+        "Weapon can possess wielder by winning contested CHA +2"
+      ]
+    },
+    "naming_rules": {
+      "normal_magic": "[feature_or_material] [weapon_type] +[bonus]",
+      "fabulous": "[material_or_feature] [weapon_type] of [benefit_theme]",
+      "legendary": "[proper_name], the [feature_or_benefit_theme] [weapon_type]",
+      "examples": [
+        "Moon-Silver Longsword +1",
+        "Dragonbone Warhammer of Returning",
+        "Rosefall, the Blood-Petal Blade"
+      ]
+    },
+    "description_rules": [
+      "Mention the weapon base first.",
+      "Add the visual feature as the main physical detail.",
+      "State the bonus plainly.",
+      "Describe the benefit in game terms.",
+      "If cursed, describe the curse after the benefit.",
+      "Keep output concise and usable at the table."
+    ]
+  }
+}

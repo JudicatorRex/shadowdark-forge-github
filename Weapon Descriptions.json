@@ -1,0 +1,251 @@
+{
+  "weapon_description_rules": {
+    "tiers": {
+      "Poor": {
+        "description_goal": "Make the weapon feel worn, cheap, neglected, or unreliable.",
+        "patterns": [
+          "A [poor_condition] [weapon_base] with [damage_detail]. It feels [handling_flaw] in the hand.",
+          "This [weapon_base] has seen better days; its [part] is [poor_condition], and [sensory_detail].",
+          "A [poor_condition] weapon, marked by [damage_detail] and [history_hint]."
+        ],
+        "condition_words": [
+          "rusty",
+          "chipped",
+          "cracked",
+          "bent",
+          "dented",
+          "corroded",
+          "tarnished",
+          "splintered",
+          "ill-balanced",
+          "poorly mended"
+        ],
+        "damage_details": [
+          "a nicked edge",
+          "a loose grip",
+          "a warped haft",
+          "a cracked guard",
+          "old blood in the seams",
+          "flaking rust",
+          "frayed wrapping",
+          "a dull point"
+        ],
+        "handling_flaws": [
+          "awkward",
+          "unbalanced",
+          "too light",
+          "too heavy",
+          "ready to fail",
+          "cheaply made"
+        ]
+      },
+      "Normal": {
+        "description_goal": "Describe a practical, ordinary weapon without making it sound magical or special.",
+        "patterns": [
+          "A simple [weapon_base], well-suited for steady use.",
+          "A practical [weapon_base] with [plain_detail].",
+          "A standard [weapon_base], carried by soldiers, sellswords, and adventurers alike."
+        ],
+        "plain_details": [
+          "a plain grip",
+          "a serviceable edge",
+          "a sturdy haft",
+          "balanced weight",
+          "minimal ornament",
+          "a worn leather wrap",
+          "clean iron fittings"
+        ]
+      },
+      "Fabulous": {
+        "description_goal": "Make the weapon feel rare, beautiful, expensive, or made from unusual material, but not fully legendary.",
+        "patterns": [
+          "A [material] [weapon_base] with [craft_detail]. It [sensory_quality] when drawn.",
+          "This finely made [weapon_base] bears [ornament_detail] and a [material] finish.",
+          "An exquisite [weapon_base], forged from [material] and marked with [fabulous_detail]."
+        ],
+        "materials": [
+          "silver",
+          "moonsteel",
+          "black iron",
+          "starfall metal",
+          "blood bronze",
+          "ghostglass",
+          "embersteel",
+          "frost-iron",
+          "wyrm-bone",
+          "deep crystal",
+          "sun-gold",
+          "nightglass",
+          "thornwood",
+          "grave-silver",
+          "meteoric iron"
+        ],
+        "craft_details": [
+          "careful etching",
+          "a perfect balance",
+          "an elegant guard",
+          "runes too small to read",
+          "a polished grip",
+          "delicate inlay",
+          "a flawless edge"
+        ],
+        "ornament_details": [
+          "silver wire",
+          "tiny black gems",
+          "etched saints",
+          "spiraling vines",
+          "dragon-scale patterns",
+          "moon-shaped notches",
+          "ancient maker marks"
+        ],
+        "sensory_qualities": [
+          "catches the torchlight",
+          "rings softly",
+          "feels cold to the touch",
+          "gleams even in dim light",
+          "seems lighter than it should",
+          "smells faintly of smoke"
+        ]
+      },
+      "Legendary": {
+        "description_goal": "Make the weapon feel named, storied, dangerous, and tied to history or myth.",
+        "patterns": [
+          "[weapon_name] is a [legendary_material] [weapon_base] said to have [legendary_history]. Its [part] [supernatural_detail].",
+          "This is [weapon_name], a weapon of old renown. It bears [legendary_mark] and [ominous_trait].",
+          "Few speak the name [weapon_name] lightly. The [weapon_base] is [appearance_detail], and legends claim it [legendary_power_hint]."
+        ],
+        "legendary_materials": [
+          "star-forged",
+          "saint-blessed",
+          "hell-tempered",
+          "grave-cold",
+          "dragon-scarred",
+          "moon-bathed",
+          "blood-oathed",
+          "thrice-cursed"
+        ],
+        "legendary_histories": [
+          "slain a tyrant beneath a black moon",
+          "been carried through three doomed wars",
+          "cut the chains of a forgotten saint",
+          "vanished from a king's tomb",
+          "drunk the blood of something immortal",
+          "survived the fall of a buried empire"
+        ],
+        "legendary_marks": [
+          "a maker's mark no smith admits to knowing",
+          "names scratched into the blade",
+          "a saint's broken seal",
+          "a black jewel set into the pommel",
+          "runes that shift when unobserved",
+          "a grip wrapped in funeral cloth"
+        ],
+        "supernatural_details": [
+          "whispers in darkness",
+          "gleams with a cold inner light",
+          "stains the air with old blood",
+          "casts no shadow",
+          "hums when enemies draw near",
+          "feels warm near betrayal"
+        ],
+        "ominous_traits": [
+          "never seems clean",
+          "is heavier when drawn in anger",
+          "rings like a funeral bell",
+          "smells faintly of rain and ash",
+          "makes torch flames lean toward it",
+          "seems to remember every wound it dealt"
+        ]
+      }
+    },
+    "property_description_influences": {
+      "light": [
+        "easy to conceal",
+        "quick in the hand",
+        "built for speed over force"
+      ],
+      "heavy": [
+        "brutally weighted",
+        "made to crush armor and bone",
+        "requiring both strength and commitment"
+      ],
+      "finesse": [
+        "balanced for precise strikes",
+        "suited to a practiced hand",
+        "made for speed and accuracy"
+      ],
+      "thrown": [
+        "weighted for throwing",
+        "balanced to fly true",
+        "marked with distance notches"
+      ],
+      "two-handed": [
+        "too large for one hand",
+        "built for sweeping blows",
+        "requiring a wide stance"
+      ],
+      "versatile": [
+        "comfortable in one or both hands",
+        "adaptable in close quarters",
+        "balanced for changing grips"
+      ],
+      "reach": [
+        "made to keep foes at bay",
+        "long-hafted and threatening",
+        "dangerous before an enemy gets close"
+      ],
+      "ranged": [
+        "made for careful aim",
+        "worn smooth where fingers draw",
+        "quiet until released"
+      ],
+      "loading": [
+        "fitted with a stiff mechanism",
+        "slow but punishing",
+        "built around a heavy release"
+      ],
+      "magical": [
+        "marked by faint runes",
+        "warm with hidden power",
+        "slightly too still when held"
+      ],
+      "silvered": [
+        "pale against the light",
+        "bright along the killing edge",
+        "cold to unnatural flesh"
+      ],
+      "poisoned": [
+        "stained near the edge",
+        "smelling faintly bitter",
+        "kept in an oiled sheath"
+      ],
+      "fire": [
+        "darkened by heat",
+        "smelling of ash",
+        "warm near the grip"
+      ],
+      "cold": [
+        "rimmed with frost",
+        "painfully cold to touch",
+        "leaving mist in the air"
+      ],
+      "shadow": [
+        "darker than the light allows",
+        "difficult to focus on",
+        "drinking in torchlight"
+      ]
+    },
+    "generation_rules": [
+      "Use tier as the primary description driver.",
+      "Use weapon_base to keep the description grounded.",
+      "Use properties only as supporting details.",
+      "Poor descriptions should emphasize flaws and wear.",
+      "Normal descriptions should be short, plain, and practical.",
+      "Fabulous descriptions should emphasize material, craft, and beauty.",
+      "Legendary descriptions should include a name, history, supernatural hint, or ominous reputation.",
+      "Do not describe Normal weapons as magical or rare.",
+      "Do not overstack adjectives; one strong detail is better than four weak ones.",
+      "When a property conflicts with tier, tier wins.",
+    ]
+  }
+}

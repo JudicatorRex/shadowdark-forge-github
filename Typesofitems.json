@@ -1,0 +1,32 @@
+{
+  "foundryVersion": "13.351",
+  "systemId": "shadowdark",
+  "systemTitle": "Shadowdark RPG",
+  "itemTypes": [],
+  "itemTypeLabels": {
+    "base": "TYPES.Base",
+    "Ancestry": "TYPES.Item.Ancestry",
+    "Armor": "TYPES.Item.Armor",
+    "Background": "TYPES.Item.Background",
+    "Basic": "TYPES.Item.Basic",
+    "Boon": "TYPES.Item.Boon",
+    "Class Ability": "TYPES.Item.Class Ability",
+    "Class": "TYPES.Item.Class",
+    "Deity": "TYPES.Item.Deity",
+    "Effect": "TYPES.Item.Effect",
+    "Gem": "TYPES.Item.Gem",
+    "Language": "TYPES.Item.Language",
+    "NPC Attack": "TYPES.Item.NPC Attack",
+    "NPC Special Attack": "TYPES.Item.NPC Special Attack",
+    "NPC Spell": "TYPES.Item.NPC Spell",
+    "NPC Feature": "TYPES.Item.NPC Feature",
+    "Patron": "TYPES.Item.Patron",
+    "Potion": "TYPES.Item.Potion",
+    "Property": "TYPES.Item.Property",
+    "Scrolls & Wands": "TYPES.Item.Scrolls & Wands",
+    "Spell": "TYPES.Item.Spell",
+    "Talent": "TYPES.Item.Talent",
+    "Weapon": "TYPES.Item.Weapon"
+  },
+  "itemDataModels": {}
+}
