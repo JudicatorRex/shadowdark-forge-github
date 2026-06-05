@@ -22,6 +22,12 @@ Start the app:
 Or double-click:
 
 ```text
+Start Shadowdark Forge.bat
+```
+
+If you have the local launcher executable, you can also double-click:
+
+```text
 Shadowdark Forge.exe
 ```
 
