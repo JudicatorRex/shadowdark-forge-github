@@ -380,23 +380,23 @@ ARMOR_BASE_PROPERTY_RULES = {
 ITEM_QUALITIES = ["Poor", "Normal", "Fabulous", "Legendary"]
 POTION_QUALITIES = ["Stable", "Unstable"]
 ITEM_QUALITY_PRICE_RANGES = {
-    "Poor": (10, 20),
-    "Normal": (30, 50),
-    "Fabulous": (100, 200),
+    "Poor": (8, 16),
+    "Normal": (24, 40),
+    "Fabulous": (80, 160),
     "Legendary": (250, 500),
 }
 TREASURE_QUALITY_RULES = {
     "Poor": {
         "descriptors": ["Bent", "Muddy", "Cracked", "Dusty", "Chipped", "Scuffed", "Simple"],
-        "value": (1, 50),
+        "value": (1, 40),
     },
     "Normal": {
         "descriptors": ["Fine", "Polished", "Ceremonial", "Ancient", "Rare", "Dwarven", "Elven"],
-        "value": (50, 100),
+        "value": (40, 80),
     },
     "Fabulous": {
         "descriptors": ["Radiant", "Gilded", "Glittering", "Life-Sized", "Giant", "Intricate"],
-        "value": (100, 250),
+        "value": (80, 200),
     },
     "Legendary": {
         "descriptors": ["Flawless", "Dazzling", "Unique", "Lost", "Ancient", "Royal", "Sacred"],
