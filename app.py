@@ -1752,6 +1752,8 @@ def surface_for_tag(tag: str) -> str:
         "construct": "plating",
         "dragon": "scales",
         "elemental": "form",
+        "fire": "body",
+        "cold": "body",
         "fey": "skin",
         "fiend": "flesh",
         "fungus": "flesh",
@@ -1762,6 +1764,7 @@ def surface_for_tag(tag: str) -> str:
         "poison": "flesh",
         "shadow": "outline",
         "spider": "chitin",
+        "web": "chitin",
         "undead": "flesh",
     }
     return surfaces.get(tag, "flesh")
@@ -1777,14 +1780,24 @@ def body_texture_phrase(body: str, texture: str, surface: str) -> str:
     if body in {"eyeless mass"}:
         return f"It is an {body} with {texture} {surface}"
     if body in {"horns", "fangs", "claws", "talons", "many eyes", "spinnerets", "hooked legs", "needle teeth"}:
-        return f"{body.title()} jut from {texture} {surface}"
+        return f"{body[0].upper() + body[1:]} jut from {texture} {surface}"
     if body.endswith("body"):
         return f"Its {body} is {texture}"
     if body in {"hollow outline", "smoke body", "empty face"}:
-        return f"It shows a {body} against {texture} {surface}"
+        return f"It shows {article_for(body)} {body} against {texture} {surface}"
+    if body == "expressive face":
+        return f"An expressive face peers from {texture} {surface}"
     if body in {"weapons", "armor scraps"}:
-        return f"It carries {body} over {texture} {surface}"
+        return f"{body[0].upper() + body[1:]} hang over {texture} {surface}"
     return f"It has {body} and {texture} {surface}"
+
+
+def lowercase_first(text: str) -> str:
+    return text[:1].lower() + text[1:] if text else text
+
+
+def strip_sentence_period(text: str) -> str:
+    return text.strip().rstrip(".")
 
 
 def supernatural_sentence(sign: str) -> str:
@@ -1793,6 +1806,7 @@ def supernatural_sentence(sign: str) -> str:
         "metal pits nearby": "Metal pits and corrodes nearby.",
         "animals flee before it": "Animals flee before it arrives.",
         "webs appear where none were before": "Webs appear where none were before.",
+        "carries signs of culture or ritual": "Ritual scars, trophies, or tools hint at a culture behind it.",
     }
     if text in rewrites:
         return rewrites[text]
@@ -1802,12 +1816,211 @@ def supernatural_sentence(sign: str) -> str:
 
 
 def dominant_description_tags(prompt_text: str) -> list[str]:
-    tags = [tag for tag in matched_theme_names(prompt_text) if tag in TAG_DESCRIPTION_DETAILS]
+    matched = matched_theme_names(prompt_text)
+    tags = [tag for tag in matched if tag in TAG_DESCRIPTION_DETAILS or tag in EXTRA_DESCRIPTION_DETAILS]
     if not tags:
         return []
+    priority = {
+        "fire": 0,
+        "cold": 0,
+        "web": 0,
+        "fear": 0,
+        "curse": 0,
+        "poison": 1,
+        "shadow": 1,
+        "undead": 1,
+        "fey": 1,
+        "fiend": 1,
+    }
+    tags.sort(key=lambda tag: (priority.get(tag, 2), matched.index(tag)))
     count = min(len(tags), random.choice([2, 3]) if len(tags) > 1 else 1)
-    random.shuffle(tags)
-    return tags[:count]
+    if count == 1:
+        return tags[:1]
+    secondary = tags[1:]
+    random.shuffle(secondary)
+    return [tags[0], *secondary[: count - 1]]
+
+
+EXTRA_DESCRIPTION_DETAILS = {
+    "fire": {
+        "body": "ember throat, charred claws, flame-wreathed ribs",
+        "texture": "ash-black, ember-red, smoke-stained",
+        "sound_smell": "smoke, crackle, scorched hair",
+        "movement": "flares, smolders, surges",
+        "supernatural": "flames dim or turn strange colors",
+    },
+    "cold": {
+        "body": "ice-rimed teeth, frostbitten hands, glassy eyes",
+        "texture": "ice-blue, snow-pale, frost-caked",
+        "sound_smell": "thin cracking, winter air, frozen earth",
+        "movement": "glides, stiffens, creeps",
+        "supernatural": "breath fogs in its presence",
+    },
+    "web": {
+        "body": "many eyes, spinnerets, hooked legs",
+        "texture": "chitinous, glossy, silk-draped",
+        "sound_smell": "skittering, silk stretch, dry hiss",
+        "movement": "climbs, drops, scuttles",
+        "supernatural": "webs appear where none were before",
+    },
+    "fear": {
+        "body": "wide staring eyes, clenched teeth, a too-still face",
+        "texture": "ashen, sweat-slick, corpse-pale",
+        "sound_smell": "whispers, shallow breathing, cold sweat",
+        "movement": "waits too still, flinches forward, turns its head slowly",
+        "supernatural": "nearby shadows bend incorrectly",
+    },
+    "curse": {
+        "body": "blackened nails, branded skin, a marked brow",
+        "texture": "scarred, ink-stained, waxy",
+        "sound_smell": "muttering, old incense, bitter smoke",
+        "movement": "limps, circles, gestures sharply",
+        "supernatural": "truth feels slippery nearby",
+    },
+}
+
+
+def monster_description_tags(prompt_text: str) -> list[str]:
+    tags = dominant_description_tags(prompt_text)
+    return tags or ["monster"]
+
+
+def monster_tag_detail(tag: str, key: str, fallback: list[str]) -> str:
+    details = TAG_DESCRIPTION_DETAILS.get(tag, {}) or EXTRA_DESCRIPTION_DETAILS.get(tag, {})
+    if key in details:
+        return detail_option(details[key])
+    return random.choice(fallback)
+
+
+def monster_physical_appearance(tags: list[str], level_word: str, creature_label: str) -> str:
+    tag = tags[0]
+    body = monster_tag_detail(tag, "body", ["scarred limbs", "a hunched body", "hard eyes", "old wounds"])
+    texture_tag = tags[1] if len(tags) > 1 else tag
+    texture = monster_tag_detail(texture_tag, "texture", ["scarred", "dust-caked", "mottled", "bruised"])
+    surface = surface_for_tag(texture_tag)
+    physical = strip_sentence_period(body_texture_phrase(body, texture, surface))
+    if physical.startswith(("It ", "Its ")):
+        templates = [
+            f"{article_for(level_word).title()} {level_word} {creature_label}, {lowercase_first(physical)}.",
+            f"At a glance, this {level_word} {creature_label} is hard to mistake: {lowercase_first(physical)}.",
+            f"{physical}, giving the {creature_label} a {level_word} outline.",
+        ]
+    else:
+        templates = [
+            f"{physical} on this {level_word} {creature_label}.",
+            f"At a glance, the {creature_label}'s shape is defined by one detail: {lowercase_first(physical)}.",
+            f"The first thing visible on this {level_word} {creature_label}: {lowercase_first(physical)}.",
+        ]
+    return random.choice(templates)
+
+
+def monster_defining_feature(tags: list[str]) -> str:
+    feature_options = {
+        "monster": [
+            "One feature draws the eye: fresh scars arranged like tally marks.",
+            "Its silhouette is wrong at a glance, as if something important is missing.",
+            "A cracked charm, old wound, or trophy marks it as more than a wandering beast.",
+        ],
+        "fire": ["Heat ripples from its mouth whenever it breathes.", "Old burns glow under its skin when it tenses to strike."],
+        "cold": ["Frost collects along its joints even in warm air.", "Its breath falls as white crystals that crackle underfoot."],
+        "fear": ["Looking directly at it makes small sounds seem distant.", "Its gaze lingers like a threat remembered from childhood."],
+        "curse": ["Old curse-marks crawl across its body when it notices prey.", "Its shadow carries a second shape that moves a heartbeat late."],
+        "web": ["Strands of silk trail from it and catch on stone, armor, and skin.", "Its path is marked by fresh webbing where no spider has walked."],
+        "humanoid": [
+            "A stolen badge, ritual cord, or crude trophy gives away who it once served.",
+            "Its gear has been repaired too many times, each patch showing a different hand.",
+            "Fresh notches on its weapon count victories, debts, or names it refuses to forget.",
+        ],
+    }
+    tag = tags[0] if tags[0] in feature_options else tags[1] if len(tags) > 1 else tags[0]
+    if tag in feature_options:
+        return random.choice(feature_options[tag])
+    movement = monster_tag_detail(tag, "movement", ["paces", "lurks", "circles", "shudders", "waits too still"])
+    templates = [
+        f"The warning is in its movement: it {movement} before committing to violence.",
+        f"Before it attacks, it {movement}, measuring distance with predatory care.",
+        f"It {movement} in a way that makes the next strike feel inevitable.",
+    ]
+    return random.choice(templates)
+
+
+def monster_temperament_presence(tags: list[str], role: str, presence: str) -> str:
+    role_presence = {
+        "Mook": [
+            "It is skittish alone but bold when allies crowd the same target.",
+            "It snaps at openings, then looks ready to run if the fight turns.",
+        ],
+        "Soldier": [
+            "It advances with grim patience, testing defenses before committing.",
+            "It fights like it knows its role, steady enough to hold a line.",
+        ],
+        "Striker": [
+            "It watches for isolation, then lunges with sudden cruelty.",
+            "It waits for one careless step and turns that mistake into blood.",
+        ],
+        "Tank": [
+            "It plants itself in the way and dares enemies to waste strength on it.",
+            "It seems built to absorb pain and make retreat difficult.",
+        ],
+        "Controller": [
+            "It studies the whole fight, steering movement with noise, pressure, or magic.",
+            "It behaves less like a brawler and more like a trap being sprung.",
+        ],
+        "Legendary": [
+            "It carries itself like the room already belongs to it.",
+            "It does not hurry; everything nearby adjusts to its presence.",
+        ],
+    }
+    tag_presence = {
+        "beast": ["It is hungry, territorial, and quick to punish weakness.", "It reads fear like a scent and presses toward it."],
+        "construct": ["It is coldly purposeful, obeying some old command without hesitation.", "It moves with the certainty of a machine completing a sentence."],
+        "fey": ["It feels playful in the worst possible way, amused by confusion and fear.", "Its cruelty has the bright, casual edge of a game."],
+        "undead": ["It shows no haste, only the patience of something already dead.", "It waits with the awful calm of a grave that learned to move."],
+        "shadow": ["It is quiet enough that its stillness feels like an ambush.", "It lets silence do half the hunting."],
+        "giant": ["It carries a blunt, territorial confidence that fills the space around it.", "It treats walls, doors, and smaller bodies as temporary obstacles."],
+        "humanoid": [
+            "It thinks like a person, which makes its cruelty feel deliberate.",
+            "It understands fear, bargaining, and spite well enough to use all three.",
+            "There is intent behind its violence, not just hunger.",
+        ],
+    }
+    tag = tags[0]
+    if random.random() < 0.45 and tag in tag_presence:
+        return random.choice(tag_presence[tag])
+    if role in role_presence:
+        return random.choice(role_presence[role])
+    presence_sentence = presence if re.match(r"^(is|has|feels|commands|warps|inspires|dominates|carries|changes|belongs)\b", presence) else f"is {presence}"
+    return f"It {presence_sentence}."
+
+
+def monster_memorable_detail(tags: list[str], refs: list[SourceRef]) -> str:
+    tag = tags[0]
+    supernatural = (TAG_DESCRIPTION_DETAILS.get(tag, {}) or EXTRA_DESCRIPTION_DETAILS.get(tag, {})).get("supernatural", "")
+    memorable_options = {
+        "monster": [
+            "After it passes, dust and loose stones settle in a ring around its tracks.",
+            "It leaves behind a smell of iron, wet ash, or opened earth.",
+            "The smallest nearby sounds stop for a breath whenever it turns its head.",
+        ],
+        "fire": ["Its footprints smoke for a few seconds before fading.", "Flames nearby lean toward it like grass in wind."],
+        "cold": ["Water beads freeze on nearby metal as it passes.", "Its tracks rim over with frost even on dry stone."],
+        "fear": ["Anyone hearing it goes quiet before realizing they have stopped speaking.", "Even after it leaves, the room feels watched."],
+        "curse": ["Small lucky charms crack when it comes close.", "Its name feels unpleasant to say aloud."],
+        "web": ["Loose threads cling to boots and blades long after it moves on.", "A thin strand of silk always points back toward its lair."],
+        "humanoid": [
+            "It leaves bootprints beside deliberate drag marks, as if staging the scene.",
+            "When it retreats, it takes something small: a button, a tooth, a scrap of cloth.",
+            "Its camp signs are tidy, practical, and unsettlingly close to the road.",
+        ],
+    }
+    if tag in memorable_options and (tag == "humanoid" or random.random() < 0.6):
+        detail = random.choice(memorable_options[tag])
+    else:
+        detail = supernatural_sentence(supernatural) if supernatural else random.choice(memorable_options["monster"])
+    if refs:
+        pages = ", ".join(f"p. {ref.page}" for ref in refs[:2])
+        detail = f"{detail} Source inspiration: {pages}."
+    return detail
 
 
 def prompt_subject(prompt: str) -> str:
@@ -2064,65 +2277,18 @@ def build_monster_traits(prompt: str, level: int, role: str) -> list[str]:
 def build_monster_description(prompt: str, level: int, role: str, refs: list[SourceRef]) -> str:
     prompt_text = prompt.lower()
     band = level_description_band(level)
-    scale = band["scale"]
     level_word = random.choice(band["language"])
     presence = random.choice(band["presence"])
-    role_behavior = {
-        "Mook": "It fights best in numbers, pressing forward until fear or losses break the pack.",
-        "Soldier": "It holds formation, trades blows steadily, and punishes careless movement.",
-        "Striker": "It looks for exposed targets, striking hard before slipping away from retaliation.",
-        "Tank": "It absorbs punishment, blocks passage, and forces enemies to deal with it first.",
-        "Controller": "It changes the battlefield, separating enemies and turning terrain into a weapon.",
-        "Legendary": "It dominates the fight with overwhelming presence, repeated threats, and stubborn endurance.",
-    }
-    reference_hint = ""
-    if refs:
-        pages = ", ".join(f"p. {ref.page}" for ref in refs[:2])
-        reference_hint = f" Inspired by tone and encounter context from {pages}, without copying text."
-
     subject = prompt_subject(prompt)
-    creature_label = subject.lower() if subject else role
-    threat_article = article_for(scale)
-    presence_sentence = presence if re.match(r"^(is|has|feels|commands|warps|inspires|dominates|carries|changes|belongs)\b", presence) else f"is {presence}"
-    dominant_tags = dominant_description_tags(prompt_text)
-    if dominant_tags:
-        body_tag = dominant_tags[0]
-        texture_tag = dominant_tags[1] if len(dominant_tags) > 1 else dominant_tags[0]
-        sound_tag = dominant_tags[2] if len(dominant_tags) > 2 else dominant_tags[-1]
-        movement_tag = random.choice(dominant_tags)
-        sign_tag = random.choice(dominant_tags)
-        body = detail_option(TAG_DESCRIPTION_DETAILS[body_tag]["body"])
-        texture = detail_option(TAG_DESCRIPTION_DETAILS[texture_tag]["texture"])
-        sound_smell = detail_option(TAG_DESCRIPTION_DETAILS[sound_tag]["sound_smell"])
-        movement = detail_option(TAG_DESCRIPTION_DETAILS[movement_tag]["movement"])
-        supernatural = TAG_DESCRIPTION_DETAILS[sign_tag]["supernatural"]
-        atmosphere = atmosphere_phrase(sound_smell)
-        surface = surface_for_tag(texture_tag)
-        physical = body_texture_phrase(body, texture, surface)
-        if len(dominant_tags) == 1:
-            blend = f"{physical}, and {atmosphere}."
-        else:
-            blend = f"{physical}; {atmosphere}."
-    else:
-        movement = random.choice(["paces", "lurks", "circles", "shudders"])
-        supernatural = random.choice(
-            [
-                "the air carries a warning smell before it appears",
-                "small shadows gather at its feet",
-                "nearby dust trembles without wind",
-            ]
-        )
-        blend = "Its form is hard to place: scarred hide, ritual marks, and an old iron smell make it feel wrong."
-
-    role_sentence = role_behavior.get(role, "It acts with a clear survival instinct and a cruel sense of timing")
-    role_clause = role_sentence[3:] if role_sentence.startswith("It ") else role_sentence[0].lower() + role_sentence[1:]
-    source_sentence = f" Source inspiration: {pages}." if refs else ""
-    return (
-        f"{threat_article.title()} {scale} threat, this {level_word} {creature_label} {presence_sentence}. "
-        f"{blend} "
-        f"It {movement}, then {role_clause} "
-        f"{supernatural_sentence(supernatural)}{source_sentence}"
-    )
+    creature_label = subject.lower() if subject else role.lower()
+    tags = monster_description_tags(prompt_text)
+    parts = [
+        monster_physical_appearance(tags, level_word, creature_label),
+        monster_defining_feature(tags),
+        monster_temperament_presence(tags, role, presence),
+        monster_memorable_detail(tags, refs),
+    ]
+    return " ".join(part.strip() for part in parts if part.strip())
 
 
 def choose_attack_verb(prompt: str) -> str:
@@ -2577,11 +2743,49 @@ def pick_rule_value(tier: dict, key: str, fallback: list[str]) -> str:
     return str(random.choice(values))
 
 
-def weapon_property_sentence(detail: str) -> str:
+def weapon_property_sentence(detail: str, quality: str = "") -> str:
     text = str(detail or "").strip()
-    if text.lower().startswith("requiring "):
-        return f"It requires {text[10:]}."
-    return f"It is {text}."
+    lowered = text.lower()
+    if quality == "Poor":
+        poor_phrasing = {
+            "adaptable in close quarters": "It was built for close work, though age has made it less dependable.",
+            "balanced for changing grips": "It was made for changing grips, though it no longer moves cleanly.",
+            "balanced for precise strikes": "It was once balanced for precise strikes.",
+            "balanced to fly true": "It was made to fly true, though the wear shows.",
+            "comfortable in one or both hands": "It was meant to sit comfortably in one or both hands.",
+            "made for speed and accuracy": "It was made for speed, though its best days are past.",
+            "marked with distance notches": "Old distance notches are still visible along it.",
+            "suited to a practiced hand": "It was made for a practiced hand, though age has dulled that promise.",
+            "weighted for throwing": "It was weighted for throwing, though the balance has suffered.",
+        }
+        if lowered in poor_phrasing:
+            return poor_phrasing[lowered]
+    phrasing = {
+        "adaptable in close quarters": "It remains useful in close quarters.",
+        "balanced for changing grips": "The grip shifts cleanly between one and two hands.",
+        "balanced for precise strikes": "Its balance favors precise strikes.",
+        "balanced to fly true": "Its weight carries it cleanly through the air.",
+        "comfortable in one or both hands": "It sits comfortably in one or both hands.",
+        "made for speed and accuracy": "It favors speed and accuracy.",
+        "marked with distance notches": "Distance notches are marked along it.",
+        "suited to a practiced hand": "It rewards a practiced hand.",
+        "weighted for throwing": "Its weight favors a clean throw.",
+    }
+    if lowered in phrasing:
+        return phrasing[lowered]
+    if lowered.startswith("requiring "):
+        return f"It takes {text[10:]} to use well."
+    if lowered.startswith("too "):
+        return f"Its size makes it {text}."
+    if lowered.startswith(("balanced ", "weighted ", "suited ")):
+        return f"It is {text}."
+    if lowered.startswith("built "):
+        return f"It is {text}."
+    if lowered.startswith("made "):
+        return f"It is {text}."
+    if lowered.startswith("marked ") or lowered.startswith("fitted ") or lowered.startswith("worn "):
+        return f"It is {text}."
+    return f"It feels {text}."
 
 
 def weapon_material_from_name(weapon_name: str) -> str:
@@ -2691,6 +2895,7 @@ def weapon_description_from_rules(
         "materials",
         ["silver", "black iron", "moonsteel", "starfall metal"],
     )
+    material_choice = str(material_choice).lower()
     replacements = {
         "[weapon_name]": weapon_name,
         "[weapon_base]": base_name,
@@ -2730,7 +2935,7 @@ def weapon_description_from_rules(
         pattern = pattern.replace(token, value)
     detail = weapon_property_flavor(properties, rules, "property_description_influences")
     if detail:
-        pattern = f"{pattern} {weapon_property_sentence(detail)}"
+        pattern = f"{pattern} {weapon_property_sentence(detail, quality)}"
     if base_name.lower() not in pattern.lower():
         pattern = f"{pattern} It is a {base_name}."
     return re.sub(r"\s+", " ", pattern).strip()

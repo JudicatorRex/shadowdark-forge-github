@@ -4,9 +4,9 @@
       "Poor": {
         "description_goal": "Make the weapon feel worn, cheap, neglected, or unreliable.",
         "patterns": [
-          "A [poor_condition] [weapon_base] with [damage_detail]. It feels [handling_flaw] in the hand.",
-          "This [weapon_base] has seen better days; its [part] is [poor_condition], and [sensory_detail].",
-          "A [poor_condition] weapon, marked by [damage_detail] and [history_hint]."
+          "This [poor_condition] [weapon_base] shows [damage_detail], and the grip feels [handling_flaw].",
+          "The [weapon_base] has seen hard use. Its [part] is [poor_condition], and [sensory_detail].",
+          "A rough [weapon_base] with [damage_detail], showing [history_hint]."
         ],
         "condition_words": [
           "rusty",
@@ -42,9 +42,9 @@
       "Normal": {
         "description_goal": "Describe a practical, ordinary weapon without making it sound magical or special.",
         "patterns": [
-          "A simple [weapon_base], well-suited for steady use.",
+          "A simple [weapon_base], sturdy enough for regular use.",
           "A practical [weapon_base] with [plain_detail].",
-          "A standard [weapon_base], carried by soldiers, sellswords, and adventurers alike."
+          "A plain [weapon_base] of the sort carried by guards, travelers, and sellswords."
         ],
         "plain_details": [
           "a plain grip",
@@ -59,9 +59,9 @@
       "Fabulous": {
         "description_goal": "Make the weapon feel rare, beautiful, expensive, or made from unusual material, but not fully legendary.",
         "patterns": [
-          "A [material] [weapon_base] with [craft_detail]. It [sensory_quality] when drawn.",
-          "This finely made [weapon_base] bears [ornament_detail] and a [material] finish.",
-          "An exquisite [weapon_base], forged from [material] and marked with [fabulous_detail]."
+          "This [material] [weapon_base] is finished with [craft_detail], and it [sensory_quality] when drawn.",
+          "A finely made [weapon_base] with [ornament_detail] worked into its [material] finish.",
+          "An elegant [weapon_base] of [material], marked by [fabulous_detail]."
         ],
         "materials": [
           "silver",
@@ -111,8 +111,8 @@
         "description_goal": "Make the weapon feel named, storied, dangerous, and tied to history or myth.",
         "patterns": [
           "[weapon_name] is a [legendary_material] [weapon_base] said to have [legendary_history]. Its [part] [supernatural_detail].",
-          "This is [weapon_name], a weapon of old renown. It bears [legendary_mark] and [ominous_trait].",
-          "Few speak the name [weapon_name] lightly. The [weapon_base] is [appearance_detail], and legends claim it [legendary_power_hint]."
+          "[weapon_name] carries the weight of old stories. It bears [legendary_mark] and [ominous_trait].",
+          "The [weapon_base] known as [weapon_name] is [appearance_detail]; legends claim it [legendary_power_hint]."
         ],
         "legendary_materials": [
           "star-forged",
@@ -127,9 +127,9 @@
         "legendary_histories": [
           "slain a tyrant beneath a black moon",
           "been carried through three doomed wars",
-          "cut the chains of a forgotten saint",
+          "cut the chains from a forgotten saint",
           "vanished from a king's tomb",
-          "drunk the blood of something immortal",
+          "drawn blood from something immortal",
           "survived the fall of a buried empire"
         ],
         "legendary_marks": [
@@ -143,7 +143,7 @@
         "supernatural_details": [
           "whispers in darkness",
           "gleams with a cold inner light",
-          "stains the air with old blood",
+          "leaves the smell of old blood in the air",
           "casts no shadow",
           "hums when enemies draw near",
           "feels warm near betrayal"
