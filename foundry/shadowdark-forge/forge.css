@@ -1,0 +1,3 @@
+.shadowdark-forge .window-content section { display: grid; gap: 0.65rem; }
+.shadowdark-forge label { display: grid; grid-template-columns: 6rem minmax(0, 1fr); align-items: center; }
+.shadowdark-forge [data-preview] { overflow-wrap: anywhere; }

@@ -1,0 +1,23 @@
+{
+  "id": "shadowdark-forge",
+  "title": "Shadowdark Forge",
+  "version": "0.1.0",
+  "compatibility": {
+    "minimum": "14",
+    "verified": "14"
+  },
+  "relationships": {
+    "systems": [
+      {
+        "id": "shadowdark",
+        "type": "system"
+      }
+    ]
+  },
+  "esmodules": [
+    "forge.mjs"
+  ],
+  "styles": [
+    "forge.css"
+  ]
+}
