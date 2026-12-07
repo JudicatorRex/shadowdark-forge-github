@@ -3,6 +3,7 @@ import {
   SCROLL_QUALITY_TIERS, WAND_QUALITY_TIERS, POOR_SPELL_CURSES
 } from "./rules.mjs";
 import gear from "./gear-rules.mjs";
+import hoard from "./treasure-rules.mjs";
 
 const ID = "shadowdark-forge";
 const bands = { Poor: [1, 40], Normal: [40, 80], Fabulous: [80, 200], Legendary: [250, 700] };
@@ -150,6 +151,80 @@ async function catalog() {
   return indexes.flat();
 }
 
+function weighted(weights) {
+  const options = Object.entries(weights).filter(([, weight]) => weight > 0);
+  let target = Math.random() * options.reduce((total, [, weight]) => total + weight, 0);
+  for (const [value, weight] of options) {
+    target -= weight;
+    if (target < 0) return value;
+  }
+  return options.at(-1)?.[0];
+}
+
+const bundleTypes = { basic: "Basic", weapon: "Weapon", armor: "Armor", potion: "Potion", scroll: "Scroll", wand: "Wand" };
+const bundleQuality = {
+  weapon: [[35, 64, 1, 0], [32, 64, 4, 0], [30, 64, 5, 1], [28, 66, 5, 1]],
+  scroll: [[20, 78, 2, 0], [14, 82, 4, 0], [10, 83, 6, 1], [8, 84, 7, 1]],
+  wand: [[96, 0, 4, 0], [90, 0, 10, 0], [86, 0, 13, 1], [82, 0, 17, 1]]
+};
+
+export async function generateBundle(entries, { level, locale, size, danger, category, rarity }) {
+  const sizeRule = hoard.size[size];
+  const dangerRule = hoard.danger[danger];
+  const localeRule = hoard.locales[locale];
+  const band = hoard.bands.find(rule => level <= rule.max_level);
+  const magic = Math.max(-50, band.magic_bonus + sizeRule.magic_bonus + dangerRule.magic_bonus);
+  const ranges = Object.keys(bands);
+  const available = (type, quality) => {
+    if (type === "Weapon" || type === "Armor") return bases(entries, type, quality).length > 0;
+    if (type !== "Scroll" && type !== "Wand") return true;
+    const range = (type === "Scroll" ? SCROLL_QUALITY_TIERS : WAND_QUALITY_TIERS)[quality];
+    return range && typed(entries, "Spell").some(entry =>
+      entry.system?.tier >= range[0] && entry.system.tier <= range[1] && eligibleClasses(entry.system.class).length
+    );
+  };
+  const candidates = {};
+  const weights = {};
+  for (const [key, type] of Object.entries(bundleTypes)) {
+    if (category && category !== key) continue;
+    const table = bundleQuality[key === "armor" ? "weapon" : key];
+    const index = level <= 3 ? 0 : level <= 6 ? 1 : level <= 9 ? 2 : 3;
+    const qualityWeights = Object.fromEntries(ranges.map(quality => [quality, 0]));
+    ranges.forEach((quality, i) => {
+      if (table) qualityWeights[quality] = table[index][i];
+      else {
+        const shifted = Math.max(0, Math.min(3, i + sizeRule.quality_shift + dangerRule.quality_shift));
+        qualityWeights[ranges[shifted]] += band.quality[quality];
+      }
+    });
+    if (key === "basic") qualityWeights.Poor += 10;
+    if (rarity && (key !== "wand" || rarity !== "Normal")) {
+      for (const quality of ranges) qualityWeights[quality] = Number(quality === rarity);
+    }
+    for (const quality of ranges) if (!available(type, quality)) qualityWeights[quality] = 0;
+    if (!Object.values(qualityWeights).some(Boolean)) continue;
+    candidates[key] = qualityWeights;
+    const rule = hoard.category[key];
+    weights[key] = Math.max(1, rule.base_weight * (1 + magic / 100 * rule.level_sensitivity)
+      * (localeRule.category_multipliers?.[key] ?? 1));
+  }
+  if (!Object.keys(weights).length) throw new Error("No eligible items for these treasure settings.");
+  const items = [];
+  const count = roll(...sizeRule.count);
+  for (let i = 0; i < count; i++) {
+    const key = weighted(weights);
+    let quality = weighted(candidates[key]);
+    const base = key === "basic" ? weighted(Object.fromEntries(Object.keys(TREASURE_CATEGORIES)
+      .map(value => [value, localeRule.treasure_categories?.[value] ?? 1]))) : undefined;
+    if (key === "potion") {
+      const chance = (["safe", "normal"].includes(danger) ? 0.1 : 0.25) + (quality === "Poor" ? 0.25 : 0);
+      quality = Math.random() < chance ? "Unstable" : "Stable";
+    }
+    items.push(await generate(entries, bundleTypes[key], quality, base, Math.random() < dangerRule.curse_chance));
+  }
+  return items;
+}
+
 function bases(entries, type, quality) {
   const results = typed(entries, type);
   if (type === "Armor" && ["Poor", "Normal"].includes(quality)) {
@@ -245,10 +320,18 @@ class ForgeWindow extends foundry.applications.api.ApplicationV2 {
     const entries = await catalog();
     const panel = document.createElement("section");
     panel.innerHTML = `
-      <label>Item type <select name="type">${types.map(type => `<option>${type}</option>`).join("")}</select></label>
+      <label>Item type <select name="type">${[...types, "Treasure Bundle"].map(type => `<option>${type}</option>`).join("")}</select></label>
       <label>Quality <select name="quality">${Object.keys(bands).map(quality => `<option ${quality === "Normal" ? "selected" : ""}>${quality}</option>`).join("")}</select></label>
       <label>Base <select name="base"></select></label>
       <label>Curse <input name="cursed" type="checkbox"></label>
+      <div data-bundle hidden>
+        <label>Level <input type="number" name="level" min="0" max="10" value="3"></label>
+        ${Object.entries({ locale: Object.keys(hoard.locales), size: Object.keys(hoard.size),
+          danger: Object.keys(hoard.danger), category: ["", ...Object.keys(bundleTypes)],
+          rarity: ["", ...Object.keys(bands)] }).map(([key, values]) =>
+          `<label class="bundle-label">${key} <select name="${key}">${values.map(value =>
+            `<option value="${value}" ${["dungeon", "medium", "normal"].includes(value) ? "selected" : ""}>${value || "Random"}</option>`).join("")}</select></label>`).join("")}
+      </div>
       <button type="button" data-roll><i class="fa-solid fa-dice-d20"></i> Roll</button>
       <div data-preview role="status"></div>
       <button type="button" data-create disabled>Create Item</button>
@@ -257,6 +340,9 @@ class ForgeWindow extends foundry.applications.api.ApplicationV2 {
     const quality = panel.querySelector("[name=quality]");
     const base = panel.querySelector("[name=base]");
     const cursed = panel.querySelector("[name=cursed]");
+    const bundle = panel.querySelector("[data-bundle]");
+    const bundleControls = [...bundle.querySelectorAll("input, select")];
+    const isBundle = () => type.value === "Treasure Bundle";
     const preview = panel.querySelector("[data-preview]");
     const create = panel.querySelector("[data-create]");
     const rollButton = panel.querySelector("[data-roll]");
@@ -269,6 +355,10 @@ class ForgeWindow extends foundry.applications.api.ApplicationV2 {
     };
     const refresh = () => {
       reset();
+      bundle.hidden = !isBundle();
+      quality.closest("label").hidden = isBundle();
+      base.closest("label").hidden = isBundle();
+      create.textContent = isBundle() ? "Create Bundle" : "Create Item";
       cursed.closest("label").hidden = !["Armor", "Weapon"].includes(type.value);
       options = type.value === "Basic" ? Object.keys(TREASURE_CATEGORIES)
         : nativeType(type.value) ? [] : bases(entries, type.value, quality.value);
@@ -285,25 +375,43 @@ class ForgeWindow extends foundry.applications.api.ApplicationV2 {
     quality.onchange = refresh;
     cursed.onchange = reset;
     base.onchange = reset;
+    for (const control of bundleControls) control.oninput = reset;
     refresh();
     const run = async action => {
-      for (const control of [type, quality, base, cursed, rollButton, create]) control.disabled = true;
+      const controls = [type, quality, base, cursed, rollButton, ...bundleControls];
+      for (const control of [...controls, create]) control.disabled = true;
       try {
         await action();
       } catch (error) {
         preview.textContent = error.message;
       } finally {
-        for (const control of [type, quality, base, cursed, rollButton]) control.disabled = false;
+        for (const control of controls) control.disabled = false;
         create.disabled = !pending;
       }
     };
     rollButton.onclick = () => run(async () => {
       reset();
+      if (isBundle()) {
+        if (!bundleControls[0].reportValidity()) return;
+        const settings = Object.fromEntries(bundleControls.map(control => [control.name, control.value]));
+        settings.level = Number(settings.level);
+        pending = await generateBundle(entries, settings);
+        const total = pending.reduce((sum, item) => sum + item.system.cost.gp, 0);
+        preview.innerHTML = `<strong>${pending.length} items · ${total} gp</strong><ul>${pending.map(item =>
+          `<li>${escape(item.name)} (${item.system.cost.gp} gp)</li>`).join("")}</ul>`;
+        return;
+      }
       pending = await generate(entries, type.value, quality.value, options[base.value], cursed.checked);
       const description = new DOMParser().parseFromString(pending.system.description ?? "", "text/html").body.textContent;
       preview.innerHTML = `<strong>${escape(pending.name)}</strong><p>${pending.system.cost.gp} gp</p><p>${escape(description)}</p>`;
     });
     create.onclick = () => run(async () => {
+      if (Array.isArray(pending)) {
+        const items = await foundry.documents.Item.implementation.createDocuments(pending);
+        pending = null;
+        preview.textContent = `Created ${items.length} items.`;
+        return;
+      }
       const item = await foundry.documents.Item.implementation.create(pending);
       if (!item) throw new Error("Foundry did not create the item.");
       pending = null;

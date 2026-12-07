@@ -2,9 +2,9 @@
   "id": "shadowdark-forge",
   "title": "Shadowdark Forge",
   "description": "Generate Shadowdark treasure and magic items inside Foundry.",
-  "version": "0.3.0",
-  "manifest": "https://github.com/JudicatorRex/shadowdark-forge-github/releases/download/v0.3.0/module.json",
-  "download": "https://github.com/JudicatorRex/shadowdark-forge-github/releases/download/v0.3.0/shadowdark-forge-v0.3.0.zip",
+  "version": "0.4.0",
+  "manifest": "https://github.com/JudicatorRex/shadowdark-forge-github/releases/download/v0.4.0/module.json",
+  "download": "https://github.com/JudicatorRex/shadowdark-forge-github/releases/download/v0.4.0/shadowdark-forge-v0.4.0.zip",
   "compatibility": {
     "minimum": "14",
     "verified": "14"

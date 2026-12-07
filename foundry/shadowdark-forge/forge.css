@@ -1,3 +1,6 @@
 .shadowdark-forge .window-content section { display: grid; gap: 0.65rem; }
 .shadowdark-forge label { display: grid; grid-template-columns: 6rem minmax(0, 1fr); align-items: center; }
 .shadowdark-forge [data-preview] { overflow-wrap: anywhere; }
+.shadowdark-forge label[hidden] { display: none; }
+.shadowdark-forge [data-bundle]:not([hidden]) { display: grid; gap: 0.4rem; }
+.shadowdark-forge .bundle-label { text-transform: capitalize; }
